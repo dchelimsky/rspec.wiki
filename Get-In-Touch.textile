@@ -1,7 +1,8 @@
 RSpec has an active, friendly and supportive community. You can join us here:
 
-* The [[RSpec mailing list]]
-* The "RSpec IRC channel":irc://irc.freenode.net/rspec
+* "Mailing List":rspec-users@rubyforge.org ("info": http://rubyforge.org/mailman/listinfo/rspec-users)
+* "Google Group":http://groups.google.com/group/rspec/
+* "IRC":irc://irc.freenode.net/rspec
 
 h2. Mailing List
 
