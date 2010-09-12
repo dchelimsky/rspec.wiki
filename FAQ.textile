@@ -46,3 +46,28 @@ describe "level 1" do
   end
 end
 </pre>
+
+h3. How to do "dynamically" specs
+
+It looks something like
+
+<pre>
+[1,2,3].each{|number|
+
+  it "should process number #{number}" do
+    # do stuff
+  end
+}
+</pre>
+
+NB that you can't do
+
+<pre>
+for number in [1,2,3]
+ it "should process number #{number}" do
+    p number
+ end
+end
+</pre>
+
+as the variable "number" isn't block local, so you'll end up always using the number "3" (its last value), when the blocks are later evaluated by rspec.
