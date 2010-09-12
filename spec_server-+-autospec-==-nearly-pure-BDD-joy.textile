@@ -23,7 +23,6 @@ $ script/autospec
 
 h3. Warnings
 
-* this *does not work* for view specs (due to template caching that I haven't yet figured out how to bypass consistently)
 * you may need to restart autospec when adding new files
 * you may need to restart autospec *and* the spec_server after migrations
 
