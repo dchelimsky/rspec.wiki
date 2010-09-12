@@ -1,4 +1,4 @@
-<b>rspec</b> | "rspec-rails":http://github.com/dchelimsky/rspec-rails/wikis | "rspec-tmbundle":http://github.com/dchelimsky/rspec-tmbundle/wikis | "rspec-dev":http://github.com/dchelimsky/rspec-dev/wikis |  | "ContributingPatches":/dchelimsky/rspec-dev/wikis/contributingpatches
+<b>rspec</b> | "rspec-rails":http://github.com/dchelimsky/rspec-rails/wikis | "rspec-tmbundle":http://github.com/dchelimsky/rspec-tmbundle/wikis | "rspec-dev":http://github.com/dchelimsky/rspec-dev/wikis | "ContributingPatches":/dchelimsky/rspec-dev/wikis/contributingpatches
 
 Welcome to RSpec's new home at github.
 
