@@ -1,3 +1,5 @@
+*{color:red}spec_server is deprecated. See [[spork + autospec == pure BDD joy]]
+
 There is little joy in waiting around for rails to load up every time you want to run your code examples, and there is equally less joy in having to run them manually between each change.
 
 *{color:red}It sounds like spork will become the standard for running specs with DRb, see "lighthouse ticket":https://rspec.lighthouseapp.com/projects/5645/tickets/827-roll-in-spork-to-rspec-on-rails*. The second part of this page explains how to set up your project to use spork.
