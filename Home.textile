@@ -23,6 +23,7 @@ The "rspec":http://github.com/dchelimsky/rspec repository holds the source for t
 h3. Build and install the rspec gem from source
 
 <pre>
+gem install cucumber # if necessary
 git clone git://github.com/dchelimsky/rspec.git
 cd rspec
 rake gem
