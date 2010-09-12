@@ -34,6 +34,8 @@ h3. Responding to mailing list posts
 
 Be sure to quote all relevant information from previous posts in the thread so readers don't have to go searching through the thread to understand your response.
 
+Also, please, please, please post inline rather than top-posting.
+
 h3. Cucumber
 
 Cucumber now has its "own mailing list":http://groups.google.com/group/cukes, so please post your cucumber questions there.
