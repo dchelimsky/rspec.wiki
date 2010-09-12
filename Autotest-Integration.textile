@@ -1,7 +1,12 @@
-http://zentest.rubyforge.org/ZenTest/Autotest.html
-explains what you can do; and you can add from it to  your .autotest
+See "http://zentest.rubyforge.org/ZenTest/Autotest.html":http://zentest.rubyforge.org/ZenTest/Autotest.html first.
 
-If you want to clear existing mappings, and add new mappings, while also ignoring any temp file created by cucumber, you get something like this:
+RSpec wraps the autotest command with "an autospec command":https://rspec.lighthouseapp.com/projects/5645/tickets/394
+
+rspec overrides the existing mappings in "autotest/rspec.rb":http://github.com/dchelimsky/rspec/blob/master/lib/autotest/rspec.rb
+
+rspec-rails overrides them further in "autotest/rails_rspec.rb":http://github.com/dchelimsky/rspec-rails/blob/master/lib/autotest/rails_rspec.rb
+
+Autotest will load ./.autotest and ~/.autotest (in that order) *after* it loads up RSpec's autotest subclasses, so you can further modify things in those files. For example, if you want to clear existing mappings, and add new mappings of your own, while also ignoring any temp file created by cucumber, you get something like this:
 
 <pre>
 Autotest.add_hook(:initialize) {|at|
