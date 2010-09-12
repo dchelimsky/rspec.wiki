@@ -2,7 +2,7 @@ RSpec has an active, friendly and supportive community. You can join us here:
 
 * "Mailing List":rspec-users@rubyforge.org ("info":http://rubyforge.org/mailman/listinfo/rspec-users)
 * "Google Group":http://groups.google.com/group/rspec/
-* "IRC":irc://irc.freenode.net/rspec
+* "IRC":irc://irc.freenode.net/rspec ("log":http://irclogger.com/rspec/)
 * "Twitter":http://search.twitter.com/search?q=%23rspec
 * "stackoverflow":http://stackoverflow.com/questions/tagged/rspec
 
