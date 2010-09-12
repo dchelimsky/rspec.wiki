@@ -2,30 +2,32 @@ h3. How do I run rspec files using the straight ruby interpreter (like spec_file
 
 A: add a @require 'spec/autorun'@ within the file somewhere (at the top typically)
 
-h3. How do I do nested tests that sound good?
+h3. How do I write nested example groups that sound good?
 
-A: 
-
-you can nest @describe@, @context@ and @specify@, but not @it "should"@'s, nor anything within an @it "should"@
+A: you can nest @describe@ and @context@, but not @it@, nor any of its aliases (@example@, @specify@):
 
 <pre>
-it "should do something" do
-  specify "abc" do
-    context "should some thing else" do
+describe "something" do
+  context "in some context" do
+    it "behaves one one" do
+      ...
+    end
+  end
+
+  context "in another context" do
+    it "behaves differently" do
       ...
     end
   end
 end
+</pre>
 
+This prints out:
 
-describe "abc" do
-  specify "abc" do
-     describe "y" do
-       specify "abc" do
-         ...
-       end     
-     end
-  end 
-end</pre>
-
-"ref":http://gist.github.com/275798
+<pre>
+something
+  in some context
+    behaves one way
+  in another context
+    behaves differently
+</pre>
