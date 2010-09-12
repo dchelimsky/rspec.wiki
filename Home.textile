@@ -1,6 +1,8 @@
 Welcome to RSpec's new home at github.
 
-The "rspec":http://github.com/dchelimsky/rspec repository holds only the source for the rspec gem/plugin.
+The "rspec":http://github.com/dchelimsky/rspec repository holds only the source for the rspec gem/plugin. Grab this repo if you:
+* want to build the rspec gem from the latest source
+* want to install it as a rails plugin in support of the "rspec-rails":http://github.com/dchelimsky/rspec-rails plugin.
 
 You may be looking for any of the following instead:
 
