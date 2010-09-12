@@ -22,7 +22,7 @@ The "rspec":http://github.com/dchelimsky/rspec repository holds the source for t
 * want to build the rspec gem from the latest source
 * want to install it as a rails plugin in combination with the "rspec-rails":http://github.com/dchelimsky/rspec-rails plugin.
 
-h3. Build and install the rspec gem
+h3. Build and install the rspec gem from source
 
 <pre>
 git clone git://github.com/dchelimsky/rspec.git
