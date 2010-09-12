@@ -7,8 +7,8 @@ The remedy is a combination of DRb and Autotest, in the form of rspec-rails' spe
 config.action_view.cache_template_loading = false # rails >= 2.3 only
 </code></pre>
 
-2. Add --drb to spec/spec.opts:
-<pre><code> --drb
+2. Add the drb flag to spec/spec.opts:
+<pre><code>--drb
 </code></pre>
 
 3. In a shell
