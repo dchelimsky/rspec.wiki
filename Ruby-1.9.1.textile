@@ -31,3 +31,16 @@ It's quite annoying to do `gem upgrade` and find that rspec has stopped working.
 Is there a lighthouse ticket for this?
 
 @adamsalter
+
+-----
+It doesn't fix the underlying issue, but if you're working with RSpec in Rails you can at least keep the existence of test-unit 2.0 from blowing everything up. Add a config/preinitializer.rb to your Rails project:
+
+begin
+  require 'rubygems'
+  gem 'test-unit', '~> 1.2'
+  # puts "Forced load of Test::Unit 1.2.x"
+rescue Gem::LoadError
+  # puts "Could not find Test::Unit 1.2.x, ignoring"
+end
+
+@MikeG1
