@@ -1,6 +1,6 @@
 The "The RSpec Book":http://www.pragprog.com/titles/achbd/the-rspec-book demonstrates some features that are in development branches but not yet released. Here are instructions to install all the libs that you need to work through The RSpec Book:
 
-h2. Beta 10 / 2009-09-22
+h2. Beta 10 / 2009-09-22 and Beta 11/2009-10-28
 
 * rspec-1.2.9.rc1
 * rspec-rails-1.2.9.rc1
