@@ -1,5 +1,15 @@
 The libs referenced in The "The RSpec Book":http://www.pragprog.com/titles/achbd/the-rspec-book are all in active development with frequent releases. The book demonstrates features that may have changed in newer versions. Here are the lib versions that _should_ work with each beta release:
 
+h2. Beta 13
+
+* rspec-1.3.0
+* rspec-rails-1.3.2
+* cucumber-0.3.11
+* webrat-0.6.0
+* rails-2.3.4
+* Selenium-1.1.14
+* selenium-client-1.2.16
+
 h2. Beta 10, 11, 12
 
 * rspec-1.2.9
