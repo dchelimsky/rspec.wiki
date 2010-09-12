@@ -4,7 +4,8 @@
 "rspec-dev":http://github.com/dchelimsky/rspec-dev/wikis |
 "contributing patches":/dchelimsky/rspec-dev/wikis/contributingpatches |
 "rspec website":http://rspec.info |
-"rspec at rubyforge":http://rubyforge.org/projects/rspec
+"rspec at rubyforge":http://rubyforge.org/projects/rspec | 
+[[Community]]
 
 h3. Install the latest release
 
