@@ -6,7 +6,7 @@ rspec overrides the existing mappings in "autotest/rspec.rb":http://github.com/d
 
 rspec-rails overrides them further in "autotest/rails_rspec.rb":http://github.com/dchelimsky/rspec-rails/blob/master/lib/autotest/rails_rspec.rb
 
-Autotest will load ./.autotest and ~/.autotest (in that order) *after* it loads up RSpec's autotest subclasses, so you can further modify things in those files. For example, if you want to clear existing mappings, and add new mappings of your own, while also ignoring any temp file created by cucumber, you get something like this:
+Autotest will load ~/.autotest and ./.autotest (in that order) *after* it loads up RSpec's autotest subclasses, so you can further modify things in those files. For example, if you want to clear existing mappings, and add new mappings of your own, while also ignoring any temp file created by cucumber, you get something like this:
 
 <pre>
 Autotest.add_hook(:initialize) {|at|
@@ -20,7 +20,7 @@ Autotest.add_hook(:initialize) {|at|
 }
 </pre>
 
-The nil makes sure that other :initialize hooks get executed.
+The nil makes sure that other :initialize hooks get executed (in the case of add_mapping or add_exception, nil is already returned)
 Very relevant if you have both ~/.autotest and .autotest
 
 I run autotest/spec like this
