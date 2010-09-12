@@ -5,7 +5,7 @@ h2. Beta 10 / 2009-09-??
 * rspec-1.2.9.rc1
 * rspec-rails-1.2.9.rc1
 * cucumber-0.3.11
-* webrat-0.6 ???? (TBD)
+* webrat-0.6.rc1
 * rails-2.3.4
 * Selenium-1.1.14
 * selenium-client-1.2.16
