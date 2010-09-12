@@ -3,6 +3,8 @@ RSpec generates the output you see on the command line using _formatters_ that r
 One question that came up recently was how to get rspec to abort on the first failure. A custom formatter is a simple solution for this. We can start with the progress bar formatter and override one method:
 
 <pre>
+require 'spec/runner/formatter/progress_bar_formatter'
+
 class AbortOnFirstFailureFormatter < Spec::Runner::Formatter::ProgressBarFormatter
   def example_failed(example, counter, failure)
     super
