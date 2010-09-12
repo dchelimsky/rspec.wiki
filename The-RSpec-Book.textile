@@ -3,5 +3,3 @@
 </a>
 
 "The RSpec Book":http://www.pragprog.com/titles/achbd/the-rspec-book was released in beta on January 29th, 2009. It includes material on "RSpec":http://github.com/dchelimsky/rspec, "Cucumber":http://github.com/aslakhellesoy/cucumber, "Webrat":http://github.com/brynary/webrat, "Mock Objects":http://www.mockobjects.com/, "Rails":http://github.com/rails/rails, and "Behaviour Driven Development":http://dannorth.net/introducing-bdd
-
-We're expecting to release beta 3.0 the week of March 23.
