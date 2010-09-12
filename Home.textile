@@ -6,29 +6,5 @@
 
 <b>rspec</b> | "rspec-dev":http://github.com/dchelimsky/rspec-dev/wikis | "rspec.info":http://rspec.info | "rdoc":http://rspec.rubyforge.org/rspec | "rubyforge":http://rubyforge.org/projects/rspec
 
-h3. Install the latest release
 
-RSpec releases are published to rubyforge and available through the standard rubygems mechanism:
-
-  [sudo] gem install rspec
-
-<hr>
-<br>
-
-The "rspec":http://github.com/dchelimsky/rspec repository holds the source for the rspec gem/plugin. Clone this repo if you:
-* want to build the rspec gem from the latest source
-* want to install it as a rails plugin in combination with the "rspec-rails":http://github.com/dchelimsky/rspec-rails plugin.
-
-h3. Build and install the rspec gem from source
-
-<pre>
-gem install cucumber # if necessary
-git clone git://github.com/dchelimsky/rspec.git
-cd rspec
-rake gem
-rake install_gem
-</pre>
-
-h3. Install as a Rails plugin
-
-It is also possible to install rspec as a rails plugin. See [[Rails]].
+See [[a-table-of-contents]] for installation and development topics.
