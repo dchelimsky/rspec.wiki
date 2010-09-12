@@ -1,4 +1,4 @@
-Issues related to configuring rspec gems in rails 2.2 and 2.3 have been substantially resolved in the rspec-rails1.2.0 release.
+Issues related to configuring rspec gems in rails 2.2 (see "Check the configuration" section below for NOTES:) and 2.3 have been substantially resolved in the rspec-rails1.2.0 release.
 
 Here are the steps to upgrade to the 1.2.0 gems on a Mac.
 
@@ -39,6 +39,11 @@ $ rake gems RAILS_ENV=test
  - [I] rspec = 1.2.0
  - [I] rspec-rails = 1.2.0
 </pre>
+
+NOTES: 
+* Some people have reported to receive an error relating to dependencies (something that looks like "this":error_gist) when using rails 2.2. If you have the option, use rails >= 2.3, which should resolve the problem. If you do not have the option to use rails >= 2.3, then one solution is patching your lib/rails/gem_dependency.rb dependencies function with something like return [] if nil.
+
+[error_gist]http://gist.github.com/104607
 
 h3. Bundle the gems
 
