@@ -12,7 +12,7 @@ rspec and rspec-rails >= 1.2.0 works with Ruby 1.9.1
 
 Thanks to all who contributed to make this happen, especially Matthias Hennemeyer and Lasitha Ranatunga, who submitted patches and figured out where the problems were.
 
-h3. RSpec/Rails/Ruby1.9 and Test::Unit
+h3. RSpec+Rails+Ruby1.9 and Test::Unit
 
 As of this writing, rspec-rails running in ruby-1.9 *requires test-unit-1.2.3*. We're looking to make this more flexible in a future release, but that's what works now.
 
