@@ -1,0 +1,32 @@
+http://zentest.rubyforge.org/ZenTest/Autotest.html
+explains what you can do; and you can add from it to  your .autotest
+
+If you want to clear existing mappings, and add new mappings, while also ignoring any temp file created by cucumber, you get something like this:
+
+<pre>
+Autotest.add_hook(:initialize) {|at|
+  at.add_exception %r{^\.git}  # ignore Version Control System
+  at.add_exception %r{^./tmp}  # ignore temp files, lest autotest will run again, and again...
+  #  at.clear_mappings         # take out the default (test/test*rb)
+  at.add_mapping(%r{^lib/.*\.rb$}) {|f, _|
+    Dir['spec/**/*.rb']
+  }
+  nil
+}
+</pre>
+
+The nil makes sure that other :initialize hooks get executed.
+Very relevant if you have both ~/.autotest and .autotest
+
+I run autotest/spec like this
+<pre>
+$ RUBYLIB=./lib RUBYOPT=-rubygems AUTOFEATURE=true autospec
+</pre>
+but you may find this to be good enough:
+<pre>
+$ RUBYLIB=./lib RUBYOPT=-rubygems autotest
+</pre>
+
+Though autotest/spec will rerun when you modify .autotest, it will not execute the :initialize hook, you have to press ^C once.
+
+Also see "Cucumber's Autotest Integration":http://wiki.github.com/aslakhellesoy/cucumber/autotest-integration
