@@ -41,7 +41,13 @@ Add <code>--drb</code> to <code>spec/spec.opts</code>
 
 or
 
+<pre><code>spec spec/</code></pre>
+
+If this fails to use spork, try including @--drb@ manually:
+
 <pre><code>spec --drb spec/</code></pre>
+
+To get the TextMate RSpec bundle to use spork, go to Preferences &rarr; Advanced &rarr; Shell Variables and set @TM_RSPEC_OPTS@ to @--drb@.
 
 7. Write some specs and code!!!!
 
