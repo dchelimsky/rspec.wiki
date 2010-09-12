@@ -20,7 +20,7 @@ Sadly, due to the order in which things get loaded, it turns out to be a thus-fa
 * test-unit > 1.2.3
 * minitest_tu_shim
 
-If you are able to get it to work with either installed, please help out your brethren and submit patches to "http://rspec.lighthouseapp.com":http://rspec.lighthouseapp.com.
+If you are able to get it to work with either installed, please help out your brethren and submit patches to "http://rspec.lighthouseapp.com":https://rspec.lighthouseapp.com/projects/5645-rspec.
 
 ------
 
