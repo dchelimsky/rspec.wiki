@@ -1,6 +1,13 @@
-%{font-weight:bold; color:red; font-size:1.1em}IMPORTANT: Instead of making a github pull request, please file a ticket at "http://rspec.lighthouseapp.com":http://rspec.lighthouseapp.com.%
-
 Interested in contributing a patch to "rspec":/dchelimsky/rspec, "rspec-rails":/dchelimsky/rspec-rails or the "rspec-tmbundle":/dchelimsky/rspec-tmbundle? See the "rspec-dev README":http://github.com/dchelimsky/rspec-dev for everything you need to know to get the rspec-dev environment up and running. Once you've done that, here are a few things to keep in mind:
+
+%{font-weight:bold; color:red; font-size:1.1em}IMPORTANT: Please do not submit pull requests%
+
+For rspec-1, please file a ticket at "http://rspec.lighthouseapp.com":http://rspec.lighthouseapp.com.
+For rspec-2, please file an issue with the relevant repository:
+* "http://github.com/rspec/rspec-core":http://github.com/rspec/rspec-core
+* "http://github.com/rspec/rspec-expectations":http://github.com/rspec/rspec-expectations
+* "http://github.com/rspec/rspec-mocks":http://github.com/rspec/rspec-mocks
+* "http://github.com/rspec/rspec-rails":http://github.com/rspec/rspec-rails
 
 h3. Clean histories when sharing changes
 
