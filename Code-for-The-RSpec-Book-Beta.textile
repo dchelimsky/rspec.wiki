@@ -1,4 +1,14 @@
-The "The RSpec Book":http://www.pragprog.com/titles/achbd/the-rspec-book demonstrates some features that are in development branches but not yet released. Here are instructions to install all the libs that you need to work through The RSpec Book Beta-2.0:
+The "The RSpec Book":http://www.pragprog.com/titles/achbd/the-rspec-book demonstrates some features that are in development branches but not yet released. Here are instructions to install all the libs that you need to work through The RSpec Book:
+
+h2. Beta-3.0
+
+For this release you can actually use published gems:
+
+<pre>
+[sudo] gem install rspec rspec-rails cucumber webrat
+</pre>
+
+h2. Beta-2.0
 
 h3. rspec and rspec-rails
 
