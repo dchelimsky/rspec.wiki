@@ -6,7 +6,7 @@ Or to inherit against a sea of matchers
 And by declaration extend them?  To fail: to raise;
 No more; and by a raise to say we throw
 The exception and the thousand natural returns
-The code is heir to, 'tis an expectation
+The code is heir to, 'tis a specification
 Devoutly to be wished.  To fail: to raise;
 To raise, perchance to rescue: ay, there's the rub,
 For in that state of exception what tests may fail
