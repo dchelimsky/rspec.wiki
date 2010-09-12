@@ -8,25 +8,23 @@ RSpec has an active, friendly and supportive community. You can join us here:
 
 h2. Mailing List
 
-If you're stuck on something and you're using RSpec or "Cucumber":http://github.com/aslakhellesoy/cucumber/tree/master, you might want to send an email to the community of other users. We're generally a friendly and helpful bunch.
+If you're stuck on something and you're using RSpec, you might want to send an email to the community of other users. We're generally a friendly and helpful bunch.
 
 Before you do though, please keep in mind that the list is read and responded to by volunteers who are busy people. Be sure to ask your question clearly and concisely, and use tags to indicate the subject of your question in the subject line:
 
 e.g.
 <pre>
-[RSpec]
-[Cucumber]
-[Webrat] (Webrat also has a separate mailing list)
-[Rails] (Rails has tons of other forums too - please only ask here if
-it's RSpec or Cucumber related)
+[Rails] (Rails has tons of other forums too - please only ask here if it's RSpec related)
 [BDD]
 [OT] (Off topic)
 </pre>
 etc...
 
-or, if your post is about several topics:
+Also, please tell us:
 
-<pre>
-[Cucumber,Ruby]
-[RSpec,Rails]
-</pre>
+* What rspec version you're using: <code>spec --version</code>, <code>script/spec --version</code> for rails
+* What other gems and versions you're using: <code>gem list</code>
+* What command you ran
+* What the output, error message and trace was: <code>--backtrace</code>
+* What relevant code you have. Don't _describe_ your code, show it: "http://gist.github.com/":http://gist.github.com/
+* And finally, tell us how to reproduce the error.
