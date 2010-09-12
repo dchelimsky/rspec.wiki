@@ -37,7 +37,7 @@ Add <code>--drb</code> to <code>spec/spec.opts</code>
 
 6. Run your specs in another.
 
-<pre><code>autospec</code></pre>
+<pre><code>autospec # same as spec --autospec</code></pre>
 
 or
 
