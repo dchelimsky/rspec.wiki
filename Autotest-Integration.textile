@@ -51,3 +51,8 @@ require 'autotest/growl'
 </pre>
 
 For more details, see "getting-started-with-autotest":http://ph7spot.com/musings/getting-started-with-autotest
+
+h3. RSpec 2 Notes
+
+For RSpec 2 there is no need to load the *redgreen* gem, since RSpec 2 does its own coloring. 
+Also don't use RSPEC=true. You can use AUTOFEATURE=false to disable auto-running cucumber features.  
