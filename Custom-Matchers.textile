@@ -38,23 +38,23 @@ That's it!
 
 h3. How it works
 
-The define() method defines a method named be_a_multiple_of(expected) that returns matcher object initialized with the expected value. So be_a_multiple_of(3) assigns 3 as the expected value.
+The <code>define()</code> method defines a method named <code>be_a_multiple_of(expected)</code> that returns matcher object initialized with the expected value. So <code>be_a_multiple_of(3)</code> assigns <code>3</code> as the expected value.
 
-The match method within the matcher definition block defines a match block. If called with the should() method, like so:
+The <code>match</code> method within the matcher definition block defines a match block. If called with the <code>should()</code> method, like so:
 
 <pre>
 9.should be_a_multiple_of(3)
 </pre>
 
-... then the expectation will pass if the block returns true. If the block returns false, the example will fail with an error message saying "expected 9 to be a multiple of 3"
+... then the expectation will pass if the block returns <code>true</code>. If the block returns <code>false</code>, the example will fail with an error message saying "expected 9 to be a multiple of 3"
 
-If called with should_not(), like so:
+If called with <code>should_not()</code>, like so:
 
 <pre>
 9.should_not be_a_multiple_of(3)
 </pre>
 
-... then the expectation will pass if the block returns false. If the block returns true, in this case, then the example will fail with an error message saying "expected 9 not to be a multiple of 3"
+... then the expectation will pass if the block returns <code>false</code>. If the block returns <code>true</code>, in this case, then the example will fail with an error message saying "expected 9 not to be a multiple of 3"
 
 h3. Auto-generated description/docstring
 
