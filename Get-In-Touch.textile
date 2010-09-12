@@ -18,7 +18,9 @@ e.g.
     [OT] (Off topic)
 etc...
 
-Also, please tell us:
+h3. Provide some context
+
+Help us help you by providing the following information:
 
 * What rspec version you're using: <code>spec --version</code>, <code>script/spec --version</code> for rails
 * What other gems and versions you're using: <code>gem list</code>
@@ -26,6 +28,10 @@ Also, please tell us:
 * What the output, error message and trace was: <code>--backtrace</code>
 * What relevant code you have. Don't _describe_ your code, show it: "http://gist.github.com/":http://gist.github.com/
 * And finally, tell us how to reproduce the error.
+
+h3. Responding to mailing list posts
+
+Be sure to quote all relevant information from previous posts in the thread so readers don't have to go searching through the thread to understand your response.
 
 h3. Cucumber
 
