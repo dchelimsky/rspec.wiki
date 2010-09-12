@@ -1,0 +1,3 @@
+rspec >= 1.1.99.12 works with Ruby 1.9.1
+
+rspec-rails does not (yet) (though some report they are using it)
