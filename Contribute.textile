@@ -65,8 +65,7 @@ This runs all the examples in the example_rails_app and in the plugin's spec dir
 against 4 versions of rails (2.2.2, 2.1.2, 2.0.2, and edge). To run against only one version,
 do this:
 
-<pre><code>
-RSPEC_RAILS_VERSION=2.1.2 rake rspec:pre_commit
+<pre><code>RAILS_VERSION_FOR_RSPEC=v2.3.2 rake rspec:pre_commit
 </code></pre>
 
 If you want to get more granular and run individual examples or spec files, you
