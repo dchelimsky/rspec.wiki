@@ -13,11 +13,9 @@ If you're stuck on something and you're using RSpec, you might want to send an e
 Before you do though, please keep in mind that the list is read and responded to by volunteers who are busy people. Be sure to ask your question clearly and concisely, and use tags to indicate the subject of your question in the subject line:
 
 e.g.
-<pre>
-[Rails] (Rails has tons of other forums too - please only ask here if it's RSpec related)
-[BDD]
-[OT] (Off topic)
-</pre>
+    [Rails] (Rails has tons of other forums too - please only ask here if it's RSpec related)
+    [BDD]
+    [OT] (Off topic)
 etc...
 
 Also, please tell us:
@@ -28,3 +26,7 @@ Also, please tell us:
 * What the output, error message and trace was: <code>--backtrace</code>
 * What relevant code you have. Don't _describe_ your code, show it: "http://gist.github.com/":http://gist.github.com/
 * And finally, tell us how to reproduce the error.
+
+h3. Cucumber
+
+Cucumber now has its "own mailing list":http://groups.google.com/group/cukes, so please post your cucumber questions there.
