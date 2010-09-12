@@ -1,0 +1,1 @@
+Rspec 2 is in development under the "rspec github user":http://github.com/rspec
