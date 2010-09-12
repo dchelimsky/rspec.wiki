@@ -1,10 +1,10 @@
 h1. rspec-rails
 
-rspec-rails is a Ruby on Rails plugin that allows you to use the rspec testing framework to test various parts of your rails web-app.
+rspec-rails extends RSpec and Ruby on Rails so you can specify the behaviour of your rails web-app.
 
 h2. Rails 3
 
-Rails 3 requires rspec 2 . Mainline development of rspec 2 is done under the guise of the 'rspec' github user - "github.com/rspec/rspec-rails":http://github.com/rspec/rspec-rails.
+Rails 3 requires rspec 2 . Development of rspec-rails-2 has moved to "github.com/rspec/rspec-rails":http://github.com/rspec/rspec-rails.
 
 h2. Use "rspec":http://github.com/dchelimsky/rspec and "rspec-rails":http://github.com/dchelimsky/rspec-rails gems
 
