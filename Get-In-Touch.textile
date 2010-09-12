@@ -1,0 +1,26 @@
+If you're stuck on something and you're using RSpec or "Cucumber":http://github.com/aslakhellesoy/cucumber/tree/master, you might want to send an email to the community of other users. We're generally a friendly and helpful bunch.
+
+Before you do though, please remember that the list is read and responded to by volunteers who are busy people. Please be sure to ask your question clearly and concisely, and use tags to indicate the subject of your question in the subject line:
+
+e.g.
+<pre>
+[RSpec]
+[Cucumber]
+[Webrat] (Webrat also has a separate mailing list)
+[Rails] (Rails has tons of other forums too - please only ask here if
+it's RSpec or Cucumber related)
+[BDD]
+[OT] (Off topic)
+</pre>
+etc...
+
+or if your post is about several topics, for example:
+
+<pre>
+[Cucumber,Ruby]
+[RSpec,Rails]
+</pre>
+
+Okay, now you know the rules of the game, here's the address for the list:
+
+"http://groups.google.com/group/rspec/":http://groups.google.com/group/rspec/
