@@ -47,15 +47,3 @@ ruby script/plugin install git://github.com/dchelimsky/rspec.git
 ruby script/plugin install git://github.com/dchelimsky/rspec-rails.git
 ruby script/generate rspec
 </pre>
-
-h2. Install RSpec's edge for rails <= 2.0.4
-
-<pre>
-cd vendor/plugins
-git clone git://github.com/dchelimsky/rspec.git
-git clone git://github.com/dchelimsky/rspec-rails.git
-rm -rf rspec/.git
-rm -rf rspec-rails/.git
-cd ../../
-ruby script/generate rspec
-</pre>
