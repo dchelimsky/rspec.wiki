@@ -6,9 +6,6 @@
 "rspec website":http://rspec.info |
 "rspec at rubyforge":http://rubyforge.org/projects/rspec
 
-The "rspec":http://github.com/dchelimsky/rspec repository holds the source for the rspec gem/plugin.
-Clone this repo if you want to build the rspec gem from the latest source.
-
 h3. Build and install the rspec gem
 
 <code><pre>
