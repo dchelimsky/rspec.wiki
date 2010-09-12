@@ -6,16 +6,7 @@ The "rspec-rails":http://github.com/dchelimsky/rspec-rails repository holds the 
 
 h2. rspec and rspec-rails gems
 
-As of release 1.1.5, rspec-rails is now released as a gem. If you are using an official rails release, using the rspec gems is the simplest way to use rspec in your rails app. Here's how:
-
-<pre>
-[sudo] gem install rspec-rails
-ruby script/generate rspec
-</pre>
-
-rspec is a dependency of rspec-rails and will be installed automatically when you install rspec-rails (unless you disable rubygem's default behaviour with '--ignore-dependencies')
-
-If you've been using rspec and rspec-rails as plugins, just delete them from your app.
+See [[config.gem (for Rails)]]
 
 h2. Install an RSpec release >= 1.1.4 in Rails <= 2.1.0
 
