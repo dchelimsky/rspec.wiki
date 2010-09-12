@@ -1,6 +1,6 @@
 h2. Official releases
 
-Official RSpec releases (rspec and rspec-rails) are posted to rubyforge.
+Official RSpec releases (rspec and rspec-rails) are released as gems.
 
 <pre>
 $ gem q -rn rspec
