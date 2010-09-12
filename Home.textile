@@ -12,12 +12,12 @@ The "rspec":http://github.com/dchelimsky/rspec repository holds the source for t
 
 h3. Build and install the rspec gem
 
-<pre>
+<code lang="ruby">
 git clone git://github.com/dchelimsky/rspec.git
 cd rspec
 rake gem
 gem install pkg/rspec-X.X.X.gem
-</pre>
+</code>
 
 h3. Install as a Rails plugin
 
