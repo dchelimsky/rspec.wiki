@@ -31,9 +31,9 @@ The <code>spork --bootstrap</code> command adds some instructions and code to <c
 
 Add <code>--drb</code> to <code>spec/spec.opts</code>
 
-5. Fire up spork in one windows
+5. Fire up spork in one window.
 
-<pre><code>spork rspec</code></pre>
+<pre><code>spork</code></pre>
 
 6. Run your specs in another.
 
@@ -41,7 +41,7 @@ Add <code>--drb</code> to <code>spec/spec.opts</code>
 
 or
 
-<pre><code>spec --drb spec</code></pre>
+<pre><code>spec --drb spec/</code></pre>
 
 7. Write some specs and code!!!!
 
