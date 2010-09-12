@@ -4,7 +4,7 @@
 </a>
 </div>
 
-<b>rspec</b> | "rspec-dev":http://github.com/dchelimsky/rspec-dev/wikis | "rspec.info":http://rspec.info | "rubyforge":http://rubyforge.org/projects/rspec
+<b>rspec</b> | "rspec-dev":http://github.com/dchelimsky/rspec-dev/wikis | "rspec.info":http://rspec.info | "rdoc":http://rspec.rubyforge.org/rspec | "rubyforge":http://rubyforge.org/projects/rspec
 
 h3. Install the latest release
 
@@ -14,7 +14,6 @@ RSpec releases are published to rubyforge and available through the standard rub
 
 <hr>
 <br>
-
 
 The "rspec":http://github.com/dchelimsky/rspec repository holds the source for the rspec gem/plugin. Clone this repo if you:
 * want to build the rspec gem from the latest source
@@ -32,8 +31,4 @@ rake install_gem
 
 h3. Install as a Rails plugin
 
-See [[Rails]]
-
-h4. External links
-
-rspec's "rdocs":http://rspec.rubyforge.org/rspec/
+It is also possible to install rspec as a rails plugin. See [[Rails]].
