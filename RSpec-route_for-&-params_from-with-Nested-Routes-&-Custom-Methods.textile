@@ -1,0 +1,3 @@
+In my app I had nested routes with custom methods that used an HTTP PUT.  It took me a while to figure out how to get the route_for and params_from working correctly with those.  In case anyone else hits a similar problem, I posted a write up:
+
+"http://stevechanin.blogspot.com/2009/06/rspec-routefor-params-from-with-nested.html":http://stevechanin.blogspot.com/2009/06/rspec-routefor-params-from-with-nested.html
