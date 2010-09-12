@@ -2,7 +2,7 @@ The "The RSpec Book":http://www.pragprog.com/titles/achbd/the-rspec-book demonst
 
 h3. rspec and rspec-rails
 
-For rspec and rspec-rails, your best bet is to build and install the gems locally. See [[Edge]].
+For rspec and rspec-rails, you can install the 1.2.0 gems, or build and install the gems locally. See [[Install]] and [[Edge]].
 
 h3. cucumber
 
