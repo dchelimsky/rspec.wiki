@@ -1,0 +1,48 @@
+There is little joy in waiting around for rails to load up every time you want to run your code examples, and there is equally less joy in having to run them manually between each change.
+
+The remedy is a combination of two companion tools: autospec and spork.
+
+h2. Autospec
+
+The autospec script that ships with rspec is a *really, really* thin wrapper for autotest, which ships with the ZenTest suite. With the autospec wrapper, autotest watches your app, lib and spec directories for any changes and re-runs your specs every time you make a change. If all the specs are passing, it only runs the relevant spec.
+
+Autospec depends on ZenTest and autotest-rails (for ZenTest >= 4.1).
+
+<pre><code>gem install ZenTest autotest-rails
+</code></pre>
+
+h2. Spork
+
+Spork lets you run your specs in a server that is already running via DRb.
+
+1. Install spork
+<pre><code>gem install spork</code></pre>
+
+2. Bootstrap your Rails app
+<pre><code>cd /path/to/project/root
+spork --bootstrap
+</code></pre>
+
+3. Modify spec/spec_helper.rb
+
+The <code>spork --bootstrap</code> command adds some instructions and code to <code>spec/spec_helper.rb</code>. Open up that file and follow the instructions.
+
+4. Modify spec/spec.opts
+
+Add <code>--drb</code> to <code>spec/spec.opts</code>
+
+5. Fire up spork
+
+<pre><code>spork rspec</code></pre>
+
+6. Run your specs
+
+<pre><code>autospec</code></pre>
+
+7. Write some specs and code!!!!
+
+h3. Warnings
+
+* this does not work with view specs for rails versions < 2.3
+* you may need to restart autospec when adding new files
+* you may need to restart autospec *and* spork after migrations
