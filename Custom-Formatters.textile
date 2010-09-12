@@ -1,4 +1,4 @@
-RSpec generates the output you see on the command line using formatters that receive messages on events like example_group_started, example_passed, and example_failed.
+RSpec generates the output you see on the command line using _formatters_ that receive messages on events like example_group_started, example_passed, and example_failed.
 
 One question that came up recently was how to get rspec to abort on the first failure. A custom formatter is a simple solution for this. We can start with the progress bar formatter and override one method:
 
