@@ -2,7 +2,7 @@ h3. How do I run rspec files using the straight ruby interpreter (like spec_file
 
 A: add a @require 'spec/autorun'@ within the file somewhere (at the top typically)
 
-h3. How do I write nested example groups that sound good?
+h3. How do I write nested example groups that sound pleasant?
 
 A: you can nest @describe@ and @context@, but not @it@, nor any of its aliases (@example@, @specify@):
 
