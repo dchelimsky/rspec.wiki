@@ -4,7 +4,7 @@ A: add a @require 'spec/autorun'@ within the file somewhere (at the top typicall
 
 h3. How do I write nested example groups that sound pleasant?
 
-A: you can nest @describe@ and @context@, but not @it@, nor any of its aliases (@example@, @specify@):
+A: you can nest @describe@ and @context@, but not @it@, nor any of its' aliases (@example@, @specify@):
 
 <pre>
 describe "something" do
@@ -30,4 +30,19 @@ something
     behaves one way
   in another context
     behaves differently
+</pre>
+
+Another example:
+
+<pre>
+describe "level 1" do
+  describe "level 2" do
+    context "level 3" do
+      context "level 4" do
+         it "should" do
+         end
+      end
+   end
+  end
+end
 </pre>
