@@ -28,4 +28,10 @@ h3. Warnings
 
 [Note]
 
-Switching the "cache_classes to false will break Cucumber":http://rspec.lighthouseapp.com/projects/16211/tickets/165-error-when-not-caching-classes, so you'll want to have a separate environment for cucumber if you're doing this. [ed: Yes, but how???  A link to relevant Cuke doc would be appreciated here. ]
+Switching the "cache_classes to false will break Cucumber":http://rspec.lighthouseapp.com/projects/16211/tickets/165-error-when-not-caching-classes, so you'll want to have a separate environment for cucumber if you're doing this. Duplicate your environments/test.rb file to cucumber.rb and change cache_classes to true. Then add this environment setting to script/cucumber:
+
+<pre>
+#!/usr/bin/env ruby
+begin
+  ENV['RAILS_ENV'] = 'cucumber'
+</pre>
