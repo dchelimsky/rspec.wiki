@@ -24,3 +24,7 @@ A couple of words of caution:
 
 * you may need to restart autospec when adding new files
 * you may need to restart autospec *and* the spec_server after migrations
+
+[Note]
+
+Switching the cache_classes to false will break Cucumber (http://rspec.lighthouseapp.com/projects/16211/tickets/165-error-when-not-caching-classes)
