@@ -42,26 +42,3 @@ h1. Spork - An alternative to spec_server that works on Rails and all other Ruby
 The spec_server relies on Rail's class caching mechanism to ensure that your app's models are reloaded each time.  However, this approach can be problematic when working with a non-standard setup that is not relying on auto-loading as much.  There is also potential problems with this approach since state can still bleed over from one run to the next (the template caching for view specs being a prime example).  To avoid some of these problems you can consider using "spork":http://github.com/timcharper/spork/tree/master.  Spork is a drop in replacement for spec_server.  It operates by loading your projects environment once and then for each spec run it forks a child process which the needed classes for the run.  Since it is not reloading classes within the same process you can set 'cache_classes' to true.
 
 Please see "spork":http://github.com/timcharper/spork/tree/master for more information on how to set it up and use it.  Since it is a drop in replacement for the spec_server you just need to remember to run RSpec with the '--drb' flag.
-
-h2. RSpec mocks specific setup
-
-Some of the specs which were relying on RSpec mocks might fail when run with spork. A suggested hack to make them pass again, add the following inside the Spork.each_run block:
-
-<pre><code>
-# This code will be run each time you run your specs.
-    Spork.each_run do          
-      require File.expand_path(File.dirname(__FILE__) + "/test_data_builder")
-      Spec::Runner.configure do |config|
-        # ...
-
-        # == Mock Framework
-        config.mock_with :rspec
-
-        # This "hack" resets the mocks, without some specs will fail when run with spork 
-        config.after (:each) do
-          $rspec_mocks.reset_all
-        end
-
-      end
-  end
-</code></pre>
