@@ -1,0 +1,3 @@
+RSpec was written by "Steven Baker":http://github.com/srbaker in 2005, inspired by a blog post by Dave Astels entitled "A New Look at Test Driven Development":http://techblog.daveastels.com/2005/07/05/a-new-look-at-test-driven-development/
+
+TBC ....
