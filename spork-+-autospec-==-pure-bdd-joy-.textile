@@ -39,7 +39,9 @@ Add <code>--drb</code> to <code>spec/spec.opts</code>
 
 <pre><code>autospec</code></pre>
 
-(or you can run "spec spec" periodically--it will use the running spork if available)
+or
+
+<pre><code>spec --drb spec</code></pre>
 
 7. Write some specs and code!!!!
 
