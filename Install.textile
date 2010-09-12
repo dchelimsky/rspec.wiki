@@ -2,13 +2,15 @@ h2. Official releases
 
 Official RSpec releases (rspec and rspec-rails) are posted to rubyforge.
 
-  $ gem q -rn rspec
-  ....
-  rspec (1.2.0)
-  rspec-rails (1.2.0)
+<pre>
+$ gem q -rn rspec
+....
+rspec (1.2.0)
+rspec-rails (1.2.0)
 
-  [sudo] gem install rspec
-  [sudo] gem install rspec-rails
+[sudo] gem install rspec
+[sudo] gem install rspec-rails
+</pre>
 
 h2. Between releases
 
