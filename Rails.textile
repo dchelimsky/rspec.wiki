@@ -35,8 +35,8 @@ ruby script/plugin install http://rspec.rubyforge.org/svn/tags/REL_X_Y_Z/rspec_o
 h2. Install an RSpec release >= 1.1.4 in Rails edge (>= 14 July, 2008)
 
 <pre>
-ruby script/plugin install git://github.com/dchelimsky/rspec.git -r 'tag 1.1.4'
-ruby script/plugin install git://github.com/dchelimsky/rspec-rails.git -r 'tag 1.1.4'
+ruby script/plugin install git://github.com/dchelimsky/rspec.git -r 'refs/tags/1.1.4'
+ruby script/plugin install git://github.com/dchelimsky/rspec-rails.git -r 'refs/tags/1.1.4'
 ruby script/generate rspec
 </pre>
 
