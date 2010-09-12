@@ -99,7 +99,19 @@ end
 
 h3. Helper Methods
 
-Coming soon ...
+Not much to say here: just write them:
+
+<pre>
+Spec::Matchers.define :be_a_multiple_of do |expected|
+  match do |actual|
+    do_the_math(actual, expected)
+  end
+
+  def do_the_math(actual, expected)
+    actual % expected == 0
+  end
+end
+</pre>
 
 h3. Diffable
 
