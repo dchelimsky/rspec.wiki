@@ -1,8 +1,8 @@
 RSpec has an active, friendly and supportive community. You can join us here:
 
 * "Mailing List":mailto:rspec-users@rubyforge.org ("info":http://rubyforge.org/mailman/listinfo/rspec-users)
-* "Lighthouse":https://rspec.lighthouseapp.com/projects/5645-rspec/tickets
 * "Google Group":http://groups.google.com/group/rspec/ mirror
+* "Lighthouse":https://rspec.lighthouseapp.com/projects/5645-rspec/tickets
 * "IRC":irc://irc.freenode.net/rspec ("log":http://irclogger.com/rspec/)
 * "Twitter":http://search.twitter.com/search?q=%23rspec
 * "stackoverflow":http://stackoverflow.com/questions/tagged/rspec
