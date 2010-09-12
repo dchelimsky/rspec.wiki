@@ -29,14 +29,10 @@ h3. Customizing
 * [[Custom Formatters]]
 * [[Custom Matchers]]
 
-h2. Other
-
-* [[Background]]
-* [[| should_not be|should be ]]
-
 h2. Development
 
 * [[Contribute]]
 * [[Get In Touch]]
 * [[Rspec 2]]
 * [[Topic Branches]]
+* [[Background]]
