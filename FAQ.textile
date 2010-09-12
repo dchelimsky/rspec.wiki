@@ -1,0 +1,3 @@
+h3. How do I run rspec files using the straight ruby interpreter (like spec_file.rb)?
+
+A: add a @require 'spec/autorun'@ within the file somewhere (at the top typically)
