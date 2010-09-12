@@ -2,9 +2,9 @@
 "rspec-rails":http://github.com/dchelimsky/rspec-rails/wikis |
 "rspec-tmbundle":http://github.com/dchelimsky/rspec-tmbundle/wikis |
 "rspec-dev":http://github.com/dchelimsky/rspec-dev/wikis |
-"ContributingPatches":/dchelimsky/rspec-dev/wikis/contributingpatches |
-"RSpec website":http://rspec.info |
-"RSpec at Rubyforge":http://rubyforge.org/projects/rspec
+"contributing patches":/dchelimsky/rspec-dev/wikis/contributingpatches |
+"rspec website":http://rspec.info |
+"rspec at rubyforge":http://rubyforge.org/projects/rspec
 
 The "rspec":http://github.com/dchelimsky/rspec repository holds the source for the rspec gem/plugin.
 Clone this repo if you want to build the rspec gem from the latest source.
