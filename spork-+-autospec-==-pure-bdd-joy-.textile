@@ -25,7 +25,7 @@ spork --bootstrap
 
 3. Modify spec/spec_helper.rb
 
-The <code>spork --bootstrap</code> command adds some instructions and code to <code>spec/spec_helper.rb</code>. Open up that file and follow the instructions.
+The <code>spork --bootstrap</code> command adds some instructions and code to <code>spec/spec_helper.rb</code> at the top. Open up that file and follow the instructions.
 
 4. Modify spec/spec.opts
 
