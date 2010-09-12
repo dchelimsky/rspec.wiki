@@ -6,17 +6,26 @@ h3. How do I do nested tests that sound good?
 
 A: 
 
-<pre>
-specify"it does something" do
-  it "should do something else" do
- end
-end
-</pre>
-or
+you can nest @describe@, @context@ and @specify@, but not @it "should"@'s, nor anything within an @it "should"@
 
 <pre>
-context "it does something" do
- it "should do something" do
- end
+it "should do something" do
+  specify "abc" do
+    context "should some thing else" do
+      ...
+    end
+  end
 end
-</pre>
+
+
+describe "abc" do
+  specify "abc" do
+     describe "y" do
+       specify "abc" do
+         ...
+       end     
+     end
+  end 
+end</pre>
+
+"ref":http://gist.github.com/275798
