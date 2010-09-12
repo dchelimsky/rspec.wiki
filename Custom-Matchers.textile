@@ -99,11 +99,11 @@ h3. Helper Methods
 
 Coming soon ...
 
-h3. Limitations
+h3. Diffable
 
 Coming soon ...
 
-h3. Diffable
+h3. Limitations
 
 Coming soon ...
 
