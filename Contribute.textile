@@ -26,6 +26,13 @@ rake rspec:generate_pgsql_config
 # the last two require you setting up rspec_dev and rspec_test databases
 </code></pre>
 
+To install all needed gems, use geminstaller:
+<pre><code>
+sudo gem install geminstaller
+cd rspec-dev
+sudo geminstaller
+</code></pre>
+
 h3. Running the examples for everything in one shot
 
 <pre><code>
