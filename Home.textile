@@ -2,10 +2,10 @@
 "rspec-rails":http://github.com/dchelimsky/rspec-rails/wikis |
 "rspec-tmbundle":http://github.com/dchelimsky/rspec-tmbundle/wikis |
 "rspec-dev":http://github.com/dchelimsky/rspec-dev/wikis |
-"contributing patches":/dchelimsky/rspec-dev/wikis/contributingpatches |
-"rspec website":http://rspec.info |
-"rspec at rubyforge":http://rubyforge.org/projects/rspec | 
-[[Community]]
+"contributing":/dchelimsky/rspec-dev/wikis/contributingpatches |
+"rspec.info":http://rspec.info |
+"rubyforge":http://rubyforge.org/projects/rspec | 
+[[Get In Touch]]
 
 h3. Install the latest release
 
