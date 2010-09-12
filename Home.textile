@@ -33,3 +33,7 @@ rake install_gem
 h3. Install as a Rails plugin
 
 See [[Rails]]
+
+h4. External links
+
+rspec's "rdocs":http://rspec.rubyforge.org/rspec/
