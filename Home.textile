@@ -2,9 +2,7 @@
 "rspec-tmbundle":http://github.com/dchelimsky/rspec-tmbundle/wikis |
 "rspec-dev":http://github.com/dchelimsky/rspec-dev/wikis |
 "rspec.info":http://rspec.info |
-"rubyforge":http://rubyforge.org/projects/rspec | 
-[[Get In Touch]]
-
+"rubyforge":http://rubyforge.org/projects/rspec
 h3. Install the latest release
 
 RSpec releases are published to rubyforge and available through the standard rubygems mechanism:
