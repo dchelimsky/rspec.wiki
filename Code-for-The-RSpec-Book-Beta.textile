@@ -2,12 +2,19 @@ The "The RSpec Book":http://www.pragprog.com/titles/achbd/the-rspec-book demonst
 
 h2. Beta-4.0 / 2009-04-13
 
-For this beta release you'll need currently unreleased rspec[-rails] code. I've added a 1.2.2.1 tag to both libraries, so please follow the instructions on the [[Edge]] page for Development Tags, using the tag 1.2.2.1.
-
-You can use the latest cucumber and webrat gems:
+For this beta you can use the latest releases of rspec, rspec-rails, cucumber and webrat:
 
 <pre>
-[sudo] gem install cucumber webrat
+[sudo] gem install rspec rspec-rails cucumber webrat
+</pre>
+
+The versions are:
+
+<pre>
+rspec-1.2.3
+rspec-rails-1.2.3
+webrat-0.4.4
+cucumber-0.2.3
 </pre>
 
 h2. Beta-3.0 / 2009-03-25
