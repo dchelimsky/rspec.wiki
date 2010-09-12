@@ -1,1 +1,1 @@
-Welcome to the rspec wiki!
+Welcome to RSpec's new home at github.
