@@ -14,7 +14,7 @@ The versions are:
 rspec-1.2.4
 rspec-rails-1.2.4
 webrat-0.4.4
-cucumber-0.2.3
+cucumber-0.3
 </pre>
 
 h2. Beta-3.0 / 2009-03-25
