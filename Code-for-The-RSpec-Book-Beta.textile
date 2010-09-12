@@ -11,8 +11,8 @@ For this beta you can use the latest releases of rspec, rspec-rails, cucumber an
 The versions are:
 
 <pre>
-rspec-1.2.3
-rspec-rails-1.2.3
+rspec-1.2.4
+rspec-rails-1.2.4
 webrat-0.4.4
 cucumber-0.2.3
 </pre>
