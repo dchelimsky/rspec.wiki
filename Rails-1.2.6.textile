@@ -1,0 +1,38 @@
+%{color:red;font-weight:bold}rspec-rails-1.1.12 is the last release to support rails-1.2.6%
+
+Here are two ways to install rspec and rspec-rails into a rails 1.2.6 app:
+
+h3. unpack the gems
+
+<pre>
+cd vendor/plugins
+[sudo] gem install rspec -v 1.1.12
+gem unpack rspec -v 1.1.12
+mv rspec-1.1.12 rspec
+[sudo] gem install rspec-rails -v 1.1.12
+gem unpack rspec-rails -v 1.1.12
+mv rspec-rails-1.1.12 rspec-rails
+cd ../../
+script/generate rspec
+</pre>
+
+h3. checkout from git
+
+<pre>
+cd vendor/plugins
+git co git://github.com/dchelimsky/rspec.git
+cd rspec
+git co origin/1.1-maintenance
+git co -b 1.1-maintenance
+rm -rf .git
+cd ../
+git co git://github.com/dchelimsky/rspec-rails.git
+cd rspec-rails
+git co origin/1.1-maintenance
+git co -b 1.1-maintenance
+rm -rf .git
+cd ../../../
+script/generate rspec
+</pre>
+
+(NOTE - my git-fu is limited, if there is a better way to do this, please update this wiki page)
