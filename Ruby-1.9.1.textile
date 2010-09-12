@@ -16,10 +16,8 @@ h3. RSpec/Rails/Ruby1.9 and Test::Unit
 
 As of this writing, rspec-rails running in ruby-1.9 *requires test-unit-1.2.3*. We're looking to make this more flexible in a future release, but that's what works now.
 
-If you have a newer version of Test::Unit installed, your best bet is uninstall it and install 1.2.3. If you must have the newer version to remain compatible with other projects, you're going to need to add this line *to the top of RAILS_ROOT/Rakefile*
+Sadly, due to the order in which things get loaded, it turns out to be a thus-far-unresolved-challenge to get test-unit-1.2.3 to load first if you have test-unit > 1.2.3 installed. Therefore, you will probably not have good results if you have installed:
+* test-unit > 1.2.3
+* minitest_tu_shim
 
-<pre>
-gem 'test-unit', '1.2.3' if RUBY_VERSION.to_f >= 1.9
-</pre>
-
-This *should* ensure that when rake requires test/unit that it gets the older version, although there have been reports that this does not appear to work consistently. Again, we'll have a *real* solution in a future release, but at least there is *a way* to use rspec-rails in Ruby-1.9 for now.
+If you are able to get it to work with either installed, please help out your brethren and submit patches to http://rspec.lighthouseapp.com.
