@@ -9,3 +9,5 @@ rspec and rspec-rails >= 1.1.99.15 works with Ruby 1.9.1
     ...
     Passed: v1_8_6_114, 1.8.7-p72, 1.9.1-p0
 </pre>
+
+Thanks to all who contributed to make this happen, especially Matthias Hennemeyer and Lasitha Ranatunga, who submitted patches and figured out where the problems were.
