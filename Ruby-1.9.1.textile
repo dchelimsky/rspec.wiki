@@ -28,4 +28,6 @@ Why does RSpec require test-unit 1.2.3 on Ruby 1.9?
 
 It's quite annoying to do `gem upgrade` and find that rspec has stopped working. It's happened a few times now so I'm getting used to it, but still. Can't RSpec use test-unit > 2.0?
 
+Is there a lighthouse ticket for this?
+
 @adamsalter
