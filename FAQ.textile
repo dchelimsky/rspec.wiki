@@ -1,3 +1,22 @@
 h3. How do I run rspec files using the straight ruby interpreter (like spec_file.rb)?
 
 A: add a @require 'spec/autorun'@ within the file somewhere (at the top typically)
+
+h3. How do I do nested tests that sound good?
+
+A: 
+
+<pre>
+specify"it does something" do
+  it "should do something else" do
+ end
+end
+</pre>
+or
+
+<pre>
+context "it does something" do
+ it "should do something" do
+ end
+end
+</pre>
