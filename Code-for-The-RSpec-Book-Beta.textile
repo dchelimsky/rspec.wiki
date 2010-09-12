@@ -1,0 +1,19 @@
+The "The RSpec Book":http://www.pragprog.com/titles/achbd/the-rspec-book demonstrates some features that are in development branches but not yet released. Here are instructions to install all the libs that you need to work through The RSpec Book Beta-2.0:
+
+h3. rspec and rspec-rails
+
+For rspec and rspec-rails, your best bet is to build and install the gems locally. See [[Rails with rspec gems]].
+
+h3. cucumber
+
+<pre>
+[sudo] gem install aslakhellesoy-cucumber --source http://gems.github.com
+</pre>
+
+h3. webrat
+
+For webrat, you can use the 0.4.2 release
+
+<pre>
+[sudo] gem install webrat
+</pre>
