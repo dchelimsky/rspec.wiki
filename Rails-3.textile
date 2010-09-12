@@ -1,1 +1,1 @@
-Rails 3 is by rspec-rails-2.0.0, which is in development in the "rspec-rails":http://github.com/rspec/rspec-rails repo under the "rspec github user":http://github.com/rspec
+Rails 3 is supported by rspec-rails-2.0.0, which is in development in the "rspec-rails":http://github.com/rspec/rspec-rails repo under the "rspec github user":http://github.com/rspec
