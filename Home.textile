@@ -1,10 +1,15 @@
-<b>rspec</b> | "rspec-rails":http://github.com/dchelimsky/rspec-rails/wikis | "rspec-tmbundle":http://github.com/dchelimsky/rspec-tmbundle/wikis | "rspec-dev":http://github.com/dchelimsky/rspec-dev/wikis | "ContributingPatches":/dchelimsky/rspec-dev/wikis/contributingpatches
+<b>rspec</b> |
+"rspec-rails":http://github.com/dchelimsky/rspec-rails/wikis |
+"rspec-tmbundle":http://github.com/dchelimsky/rspec-tmbundle/wikis |
+"rspec-dev":http://github.com/dchelimsky/rspec-dev/wikis |
+"ContributingPatches":/dchelimsky/rspec-dev/wikis/contributingpatches |
+"RSpec website":http://rspec.info |
+"RSpec at Rubyforge":http://rubyforge.org/projects/rspec
 
-The "rspec":http://github.com/dchelimsky/rspec repository holds the source for the rspec gem/plugin. Clone this repo if you:
-* want to build the rspec gem from the latest source
-* want to install it as a rails plugin in support of the "rspec-rails":http://github.com/dchelimsky/rspec-rails plugin.
+The "rspec":http://github.com/dchelimsky/rspec repository holds the source for the rspec gem/plugin.
+Clone this repo if you want to build the rspec gem from the latest source.
 
-To build and install the rspec gem:
+h3. Build and install the rspec gem
 
 <code><pre>
 git clone git://github.com/dchelimsky/rspec.git
@@ -12,3 +17,6 @@ cd rspec
 rake gem
 gem install pkg/rspec-X.X.X.gem
 </pre></code>
+
+*NOTE:* see "rspec-rails":http://github.com/dchelimsky/rspec-rails/wikis if you want to use
+rspec with your "Ruby on Rails" app
