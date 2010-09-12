@@ -26,3 +26,7 @@ rm -rf rspec-rails/.git
 cd ../../
 ruby script/generate rspec
 </pre>
+
+h3. Layout
+
+You can see a demo rspec layout by running @ruby script\generate rspec_scaffold ModelName@ (creates model, specs)
