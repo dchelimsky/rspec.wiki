@@ -6,6 +6,12 @@ h2. Rails 3
 
 Rails 3 requires rspec 2 . Development of rspec-rails-2 has moved to "github.com/rspec/rspec-rails":http://github.com/rspec/rspec-rails.
 
+h1. Rails 2.x
+
+For rails, you'll want to somehow have access to both "rspec" and "rspec-rails"
+
+Here are various ways.
+
 h2. Use "rspec":http://github.com/dchelimsky/rspec and "rspec-rails":http://github.com/dchelimsky/rspec-rails gems
 
 See [[config.gem (for Rails)]]
@@ -18,7 +24,7 @@ ruby script/plugin install git://github.com/dchelimsky/rspec-rails.git -r 'refs/
 ruby script/generate rspec
 </pre>
 
-(update 1.2.9 to be the latest gem released version)
+(change 1.2.9 to the latest gem released version)
 
 h2. Install "rspec":http://github.com/dchelimsky/rspec and "rspec-rails":http://github.com/dchelimsky/rspec-rails plugins for Rails < 2.1.0
 
