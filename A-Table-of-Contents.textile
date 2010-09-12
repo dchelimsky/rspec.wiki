@@ -12,11 +12,11 @@ h1. Installation
 * [[spork + autospec == pure bdd joy]]
 * [[TextMate]]
 * [[Upgrades]] how rspec has changed in recent versions
-
-h2. Use
-
 * [[Autotest Integration]]
 * [[config.gem (for Rails)]]
+
+h2. Creating specs
+
 * [[FAQ]]
 * [[Matcher Libraries]]
 * [[Pending Examples]]
@@ -29,12 +29,12 @@ h3. Customizing
 * [[Custom Formatters]]
 * [[Custom Matchers]]
 
-h3. Other
+h2. Other
 
 * [[Background]]
 * [[| should_not be|should be ]]
 
-h3. Development
+h2. Development
 
 * [[Contribute]]
 * [[Get In Touch]]
