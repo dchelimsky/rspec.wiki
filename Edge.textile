@@ -18,7 +18,7 @@ rake install_gem
 
 h2. Development tags
 
-Between releases, I tag versions with 4 partials (i.e. 1.1.99.12). For those who want to keep up the latest but want to reduce the risk, you can clone/build/install these interim releases as follows:
+Between releases, I tag versions with 4 partials (e.g. 1.1.99.12). For those who want to keep up the latest but want to reduce the risk, you can clone/build/install these interim releases as follows:
 
 <pre>
 git clone git://github.com/dchelimsky/rspec.git
