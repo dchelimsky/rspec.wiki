@@ -1,3 +1,5 @@
+"rspec":http://github.com/dchelimsky/rspec/wikis | "rspec-rails":http://github.com/dchelimsky/rspec-rails/wikis | "rspec-tmbundle":http://github.com/dchelimsky/rspec-tmbundle/wikis | "rspec-dev":http://github.com/dchelimsky/rspec-dev/wikis
+
 Welcome to RSpec's new home at github.
 
 The "rspec":http://github.com/dchelimsky/rspec repository holds only the source for the rspec gem/plugin. Grab this repo if you:
