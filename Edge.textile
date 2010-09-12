@@ -10,7 +10,6 @@ rake install_gem
 If you're also using rspec-rails, do this:
 
 <pre>
-cd ..
 git clone git://github.com/dchelimsky/rspec-rails.git
 cd rspec-rails
 rake gem
@@ -29,8 +28,9 @@ git tag
 git checkout 1.1.99.12
 rake gem
 rake install_gem
+</pre>
 
-cd ..
+<pre>
 git clone git://github.com/dchelimsky/rspec-rails.git
 cd rspec-rails
 git tag
