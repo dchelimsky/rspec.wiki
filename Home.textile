@@ -1,6 +1,8 @@
 Welcome to RSpec's new home at github.
 
-We're in the process of moving some things around. I'll add more context to this later, but the short version is this:
+We're in the process of moving some things around. Things are a bit goofy right this second, but should be all set up in the next day.
+
+I'll add more context to this later, but the short version is this:
 
 "http://github.com/dchelimsky/rspec":http://github.com/dchelimsky/rspec (this repo) holds only rspec (the source for the rspec gem/plugin)
 
