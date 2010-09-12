@@ -3,3 +3,5 @@
 </a>
 
 "The RSpec Book":http://www.pragprog.com/titles/achbd/the-rspec-book was released in beta on January 29th, 2009. It includes material on "RSpec":http://github.com/dchelimsky/rspec, "Cucumber":http://github.com/aslakhellesoy/cucumber, "Webrat":http://github.com/brynary/webrat, "Mock Objects":http://www.mockobjects.com/, "Rails":http://github.com/rails/rails, and "Behaviour Driven Development":http://dannorth.net/introducing-bdd
+
+We're expecting to release the first beta update the last week of February or the first week of March. This update will include new material on simulating browser requests with Cucumber and Webrat, specifying Rails Views with RSpec (rspec-rails) as well as the next chapter in the RSpec/Cucumber tutorial.
