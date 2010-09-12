@@ -1,0 +1,5 @@
+<a target="_blank" href="http://www.pragprog.com/titles/achbd/the-rspec-book">
+<img width="152" height="182" border="0" title="The RSpec Book" alt="The RSpec Book" src="http://www.pragprog.com/images/covers/190x228/achbd.jpg?1225919437"/>
+</a>
+
+"The RSpec Book":http://www.pragprog.com/titles/achbd/the-rspec-book was released in beta on January 29th, 2009. It includes material on "RSpec":http://github.com/dchelimsky/rspec, "Cucumber":http://github.com/aslakhellesoy/cucumber, "Webrat":http://github.com/brynary/webrat, "Mock Objects":http://www.mockobjects.com/, "Rails":http://github.com/rails/rails, and "Behaviour Driven Development":http://dannorth.net/introducing-bdd
