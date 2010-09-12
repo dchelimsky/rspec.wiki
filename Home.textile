@@ -4,8 +4,8 @@ The "rspec":http://github.com/dchelimsky/rspec repository holds only the source 
 * want to build the rspec gem from the latest source
 * want to install it as a rails plugin in support of the "rspec-rails":http://github.com/dchelimsky/rspec-rails plugin.
 
-You may be looking for any of the following instead:
+You may be looking for any of the following repositories instead:
 
-* "http://github.com/dchelimsky/rspec-rails":http://github.com/dchelimsky/rspec-rails holds only the rspec-rails gem/plugin (formerly rspec_on_rails)
-* "http://github.com/dchelimsky/rspec-tmbundle":http://github.com/dchelimsky/rspec-tmbundle holds the TextMate bundle
-* "http://github.com/dchelimsky/rspec-dev":http://github.com/dchelimsky/rspec-dev holds the peripherals needed by rspec developers/contributors, and includes the other repos as git-submodules
+* "rspec-rails":http://github.com/dchelimsky/rspec-rails holds only the rspec-rails gem/plugin (formerly rspec_on_rails)
+* "rspec-tmbundle":http://github.com/dchelimsky/rspec-tmbundle holds the TextMate bundle
+* "rspec-dev":http://github.com/dchelimsky/rspec-dev holds the peripherals needed by rspec developers/contributors, and includes the other repos as git-submodules
