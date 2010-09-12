@@ -5,6 +5,7 @@ The remedy is a combination of DRb and Autotest, in the form of rspec-rails' spe
 1. In config/environments/test.rb
 <pre>
 config.cache_classes = false
+config.action_view.cache_template_loading = false
 </pre>
 
 2. Add --drb to spec/spec.opts:
