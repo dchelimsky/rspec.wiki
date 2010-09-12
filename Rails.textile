@@ -10,6 +10,8 @@ ruby script/plugin install git://github.com/dchelimsky/rspec-rails.git -r 'refs/
 ruby script/generate rspec
 </pre>
 
+(update 1.2.9 to be the latest gem released version)
+
 h2. Install "rspec":http://github.com/dchelimsky/rspec and "rspec-rails":http://github.com/dchelimsky/rspec-rails plugins for Rails < 2.1.0
 
 <pre>
