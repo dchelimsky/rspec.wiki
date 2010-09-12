@@ -93,7 +93,7 @@ Spec::Matchers.define :be_a_multiple_of do |expected|
     "be a precise multiple of #{expected}"
   end
 end
-</end>
+</pre>
 
 h3. Helper Methods
 
