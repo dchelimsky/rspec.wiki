@@ -21,4 +21,4 @@ gem install pkg/rspec-X.X.X.gem
 
 h3. Install as a Rails plugin
 
-See "rspec-rails":http://github.com/dchelimsky/rspec-rails
+See "rspec-rails":http://github.com/dchelimsky/rspec-rails/wikis
