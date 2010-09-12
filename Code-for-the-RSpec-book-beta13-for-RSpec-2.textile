@@ -1,0 +1,10 @@
+Rspec book examples using RSpec 2 
+
+* "rspec 2 codebreaker":http://github.com/kristianmandrup/rspec-book-codebreaker
+* "rspec 2 movie app":http://github.com/kristianmandrup/rspec-book-movie-app
+* "rspec 2 views example":http://github.com/kristianmandrup/rspec-book-views-example
+
+This code was tested against rspec 2.0.0.beta12. 
+
++Note:+ 
+This example code has not been approved by D. Chelimsky, and is thus merely an example of what the rspec book example code could look like using rspec 2 beta.  
