@@ -35,3 +35,17 @@ $ RUBYLIB=./lib RUBYOPT=-rubygems autotest
 Though autotest/spec will rerun when you modify .autotest, it will not execute the :initialize hook, you have to press ^C twice and restart autotest/spec.
 
 Also see "Cucumber's Autotest Integration":http://wiki.github.com/aslakhellesoy/cucumber/autotest-integration
+
+h3. Enable growl notifications (optional, for Mac OSX)
+
+Install the @autotest-growl@ gem:
+
+<pre>
+$ sudo gem install autotest-growl
+</pre>
+
+In your @~/.autotest@ or @./.autotest@ file, add:
+
+<pre>
+require 'autotest/growl'
+</pre>
