@@ -1,6 +1,6 @@
 The "The RSpec Book":http://www.pragprog.com/titles/achbd/the-rspec-book demonstrates some features that are in development branches but not yet released. Here are instructions to install all the libs that you need to work through The RSpec Book:
 
-h2. Beta-4.0 / 2009-04-13 and Beta-4.0 / 2009-05-18
+h2. Beta-4.0 / 2009-04-13 and Beta-5.0 / 2009-05-18
 
 For this beta you can use the latest releases of rspec, rspec-rails, cucumber and webrat:
 
