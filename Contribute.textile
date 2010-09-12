@@ -1,6 +1,6 @@
 %{font-weight:bold; color:red; font-size:1.1em}IMPORTANT: Instead of making a github pull request, please file a ticket at "http://rspec.lighthouseapp.com":http://rspec.lighthouseapp.com.%
 
-Interested in contributing a patch to "rspec":/dchelimsky/rspec, "rspec-rails":/dchelimsky/rspec-rails or the "rspec-tmbundle":/dchelimsky/rspec-tmbundle? See the README on http://github.com/dchelimsky/rspec-dev for everything you need to know to get the rspec-dev environment up and running. Once you've done that, here are a few things to keep in mind:
+Interested in contributing a patch to "rspec":/dchelimsky/rspec, "rspec-rails":/dchelimsky/rspec-rails or the "rspec-tmbundle":/dchelimsky/rspec-tmbundle? See the "rspec-dev README":http://github.com/dchelimsky/rspec-dev for everything you need to know to get the rspec-dev environment up and running. Once you've done that, here are a few things to keep in mind:
 
 h3. Clean histories when sharing changes
 
