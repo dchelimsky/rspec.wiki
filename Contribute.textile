@@ -15,7 +15,7 @@ This will pull down the rspec-dev repo and the others as submodules.
 Once you've cloned the repos, you need to install some dependencies and configure a thing or two:
 
 <pre><code>
-cd rspec-dev
+# in rspec-dev
 rake install_dependencies
 cd example_rails_app
 rake rspec:generate_sqlite3_config
@@ -28,15 +28,15 @@ rake rspec:generate_pgsql_config
 
 To install all needed gems, use geminstaller:
 <pre><code>
+# in rspec-dev
 sudo gem install geminstaller
-cd rspec-dev
 sudo geminstaller
 </code></pre>
 
 h3. Running the examples for everything in one shot
 
 <pre><code>
-cd rspec-dev
+# in rspec-dev
 rake pre_commit
 </code></pre>
 
@@ -49,6 +49,7 @@ The "rspec":http://github.com/dchelimsky/rspec and
 <code>rspec-dev</code>):
 
 <pre><code>
+# from rspec-dev
 cd example_rails_app/vendor/plugins/rspec
 rake
 </code></pre>
@@ -57,12 +58,13 @@ To run the examples for "rspec-rails":http://github.com/dchelimsky/rspec-rails,
 also from <code>rspec-dev</code>:
 
 <pre><code>
+# from rspec-dev
 cd example_rails_app
 rake rspec:pre_commit
 </code></pre>
 
 This runs all the examples in the example_rails_app and in the plugin's spec directory
-against 4 versions of rails (2.2.2, 2.1.2, 2.0.2, and edge). To run against only one version,
+against 5 versions of rails (v2.3.2, v2.2.2, v2.1.2, v2.0.2, and edge). To run against only one version,
 do this:
 
 <pre><code>RAILS_VERSION_FOR_RSPEC=v2.3.2 rake rspec:pre_commit
@@ -72,6 +74,7 @@ If you want to get more granular and run individual examples or spec files, you
 have to run rspec-rails' bootstrap script first:
 
 <pre><code>
+# in rspec-dev/example_rails_app
 script/generate rspec
 </code></pre>
 
@@ -80,12 +83,14 @@ this in order to ensure that the generator works correctly. Once you do this, yo
 run the example_rails_app specs like so:
 
 <pre><code>
+# in rspec-dev/example_rails_app
 rake spec
 </code></pre>
 
 To run individual examples or files and access all of the spec commands optional goodies, you can do this (for example):
 
 <pre><code>
+# in rspec-dev/example_rails_app
 script/spec vendor/plugins/rspec-rails/spec/rails/mocks/mock_model_spec.rb -cfs -e 'should say it is_a? if it is'
 </code></pre>
 
@@ -94,6 +99,7 @@ h3. Autospec (RSpec's autotest wrapper)
 You can use autospec with the rspec suite like this:
 
 <pre><code>
+# from rspec-dev
 cd example_rails_app/vendor/plugins/rspec
 autospec
 </code></pre>
