@@ -1,3 +1,5 @@
+h2. See "rspec-rails-2":http://github.com/rspec/rspec-rails for rspec-2 + rails-3
+
 h2. Use "rspec":http://github.com/dchelimsky/rspec and "rspec-rails":http://github.com/dchelimsky/rspec-rails gems
 
 See [[config.gem (for Rails)]]
