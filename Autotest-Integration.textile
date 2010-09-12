@@ -20,6 +20,16 @@ Autotest.add_hook(:initialize) {|at|
 }
 </pre>
 
+You may also have an #add_mapping for integration specs :
+<pre>
+Autotest.add_hook :initialize do |at|
+  at.add_mapping(%r%^spec/(integration)/.*rb$%) {|filename, _|
+    filename
+  }
+end
+</pre>
+
+
 The nil makes sure that other :initialize hooks get executed (in the case of add_mapping or add_exception, nil is already returned)
 Very relevant if you have both ~/.autotest and .autotest
 
