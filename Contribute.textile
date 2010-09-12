@@ -1,0 +1,119 @@
+%{font-weight:bold; color:red; font-size:1.1em}IMPORTANT: Instead of making a github pull request, please file a ticket at "http://rspec.lighthouseapp.com":http://rspec.lighthouseapp.com.%
+
+Interested in contributing a patch to "rspec":/dchelimsky/rspec, "rspec-rails":/dchelimsky/rspec-rails or the "rspec-tmbundle":/dchelimsky/rspec-tmbundle? Here's what you need to know.
+
+h3. Getting started - cloning the repositories
+
+<pre><code>
+git clone git://github.com/dchelimsky/rspec-dev.git
+cd rspec-dev
+rake git:update
+</code></pre>
+
+This will pull down the rspec-dev repo and the others as submodules.
+
+Once you've cloned the repos, you need to install some dependencies and configure a thing or two:
+
+<pre><code>
+cd rspec-dev
+rake install_dependencies
+cd example_rails_app
+rake rspec:generate_sqlite3_config
+# or, if you prefer
+rake rspec:generate_mysql_config
+# or, if you prefer
+rake rspec:generate_pgsql_config
+# the last two require you setting up rspec_dev and rspec_test databases
+</code></pre>
+
+h3. Running the examples for everything in one shot
+
+<pre><code>
+cd rspec-dev
+rake pre_commit
+</code></pre>
+
+h3. Running the examples for individual submodules
+
+The "rspec":http://github.com/dchelimsky/rspec and
+"rspec-rails":http://github.com/dchelimsky/rspec-rails repositories live in
+<code>example_rails_app/vendor/plugins</code>. To run the examples for
+"rspec":http://github.com/dchelimsky/rspec (core), do the following (from
+<code>rspec-dev</code>):
+
+<pre><code>
+cd example_rails_app/vendor/plugins/rspec
+rake
+</code></pre>
+
+To run the examples for "rspec-rails":http://github.com/dchelimsky/rspec-rails,
+also from <code>rspec-dev</code>:
+
+<pre><code>
+cd example_rails_app
+rake rspec:pre_commit
+</code></pre>
+
+This runs all the examples in the example_rails_app and in the plugin's spec directory
+against 4 versions of rails (2.2.2, 2.1.2, 2.0.2, and edge). To run against only one version,
+do this:
+
+<pre><code>
+RSPEC_RAILS_VERSION=2.1.2 rake rspec:pre_commit
+</code></pre>
+
+If you want to get more granular and run individual examples or spec files, you
+have to run rspec-rails' bootstrap script first:
+
+<pre><code>
+script/generate rspec
+</code></pre>
+
+The reason this is necessary is that running <code>rspec:pre_commit</code> generates
+this in order to ensure that the generator works correctly. Once you do this, you can
+run the example_rails_app specs like so:
+
+<pre><code>
+rake spec
+</code></pre>
+
+To run individual examples or files and access all of the spec commands optional goodies, you can do this (for example):
+
+<pre><code>
+script/spec vendor/plugins/rspec-rails/spec/rails/mocks/mock_model_spec.rb -cfs -e 'should say it is_a? if it is'
+</code></pre>
+
+h3. Autospec (RSpec's autotest wrapper)
+
+You can use autospec with the rspec suite like this:
+
+<pre><code>
+cd example_rails_app/vendor/plugins/rspec
+autospec
+</code></pre>
+
+%{color:red;}Autospec is not yet supported for running the example_rails_app or rspec-rails examples.%
+
+h3. Clean histories when sharing changes
+
+Also see [[Topic Branches]]
+
+Please keep commit histories as clean as possible.  This makes it easier for us to merge your changes into the official RSpec repo.  If your commit histories contain junk, we'll politely ask you to give us a cleaner history.
+
+The easiest way to create a clean history is to make a new branch that tracks RSpec's master branch, and then cherry-pick your own commits to it.  For example, say you had a commit whose sha is abc123 that you'd like to contribute to RSpec.  However you made a previous commit to your repo that would be irrelevant, but that would get pulled in when we pull from your repo.
+
+Here's how you would do it.  This assumes that you have a remote reference named 'rspec', and a publically-available repository named 'origin
+<pre><code>git checkout -b myfix rspec/master
+git cherry-pick abc123
+git push origin myfix</code></pre>
+
+This creates a branch named 'myfix' on your public repo.  Now you can tell us to pull from that branch of your repository.  Then once we've incorporated the change you're free to delete the branch.
+
+You don't need to create a different branch for each fix.  This would only apply if you've got commits in your repo that would be irrelevant for the fix you want to share.  
+
+h2. More steps coming soon ...
+
+Lastly, either enter a ticket or modify and existing ticket at "http://rspec.lighthouseapp.com":http://rspec.lighthouseapp.com with one of two things:
+
+* A link to the relevant commit(s) in your own fork of any of the rspec repositories. These can be at github or any other public-facing git host.
+* A git-formatted patch (created using "git-format-patch":http://www.kernel.org/pub/software/scm/git/docs/git-format-patch.html). This can be uploaded as an attachment, or just pasted into the ticket.
