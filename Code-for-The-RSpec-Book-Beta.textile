@@ -1,5 +1,16 @@
 The "The RSpec Book":http://www.pragprog.com/titles/achbd/the-rspec-book demonstrates some features that are in development branches but not yet released. Here are instructions to install all the libs that you need to work through The RSpec Book:
 
+h2. Beta 6 (coming shortly)
+
+This is based on:
+
+* rspec-1.2.6
+* rspec-rails-1.2.6
+* cucumber-0.3.11
+* webrat-0.4.4
+
+Please note that while we have tried to keep the code examples and shell commands up to date with these versions, we have not updated all of the generated output, so some of the output you see in the beta book does not align perfectly with what you actually see when you run rspec or cucumber. The reason for this is that every time we regenerate the output we have to manually re-format for the book, and we're talking about dozens of examples to go through. We will *definitely do this* before we go to print but it's just too time consuming to repeat for every beta.
+
 h2. Beta-4.0 / 2009-04-13 and Beta-5.0 / 2009-05-18
 
 For this beta you can use the latest releases of rspec, rspec-rails, cucumber and webrat:
