@@ -20,13 +20,13 @@ h3. checkout from git
 
 <pre>
 cd vendor/plugins
-git co git://github.com/dchelimsky/rspec.git
+git clone git://github.com/dchelimsky/rspec.git
 cd rspec
 git co origin/1.1-maintenance
 git co -b 1.1-maintenance
 rm -rf .git
 cd ../
-git co git://github.com/dchelimsky/rspec-rails.git
+git clone git://github.com/dchelimsky/rspec-rails.git
 cd rspec-rails
 git co origin/1.1-maintenance
 git co -b 1.1-maintenance
