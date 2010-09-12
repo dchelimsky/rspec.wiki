@@ -31,4 +31,4 @@ ruby script/generate rspec
 
 h3. Layout
 
-You can see a demo rspec layout by running @ruby script\generate rspec_scaffold ModelName@ (creates model, specs)
+You can see a demo rspec layout by running @ruby script/generate rspec_scaffold ModelName@ (creates model, specs)
