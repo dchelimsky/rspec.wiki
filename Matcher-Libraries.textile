@@ -4,3 +4,4 @@ Here are some projects that are either matcher libraries or include some rspec m
 "http://github.com/pd/rspec_hpricot_matchers/":http://github.com/pd/rspec_hpricot_matchers/
 "http://github.com/thoughtbot/shoulda/":http://github.com/thoughtbot/shoulda/
 "http://github.com/carlosbrando/remarkable/":http://github.com/carlosbrando/remarkable/
+"http://github.com/technoweenie/rspec_on_rails_on_crack/":http://github.com/technoweenie/rspec_on_rails_on_crack/
