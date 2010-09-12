@@ -1,0 +1,6 @@
+Here are some projects that are either matcher libraries or include some rspec matchers:
+
+"http://github.com/joshknowles/rspec-on-rails-matchers/":http://github.com/joshknowles/rspec-on-rails-matchers/
+"http://github.com/pd/rspec_hpricot_matchers/":http://github.com/pd/rspec_hpricot_matchers/
+"http://github.com/thoughtbot/shoulda/":http://github.com/thoughtbot/shoulda/
+"http://github.com/carlosbrando/remarkable/":http://github.com/carlosbrando/remarkable/
