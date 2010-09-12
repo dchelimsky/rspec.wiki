@@ -1,1 +1,8 @@
 Welcome to RSpec's new home at github.
+
+We're in the process of moving some things around. I'll add more context to this later, but the short version is this:
+
+http://github.com/dchelimsky/rspec (this repo) holds only rspec (the source for the rspec gem/plugin)
+http://github.com/dchelimsky/rspec-rails holds only the rspec-rails plugin (formerly rspec_on_rails)
+http://github.com/dchelimsky/rspec-tmbundle holds the TextMate bundle
+http://github.com/dchelimsky/rspec-dev holds the peripherals needed by rspec developers/contributors, and includes the other repos as git-submodules
