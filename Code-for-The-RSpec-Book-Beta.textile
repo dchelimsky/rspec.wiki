@@ -3,7 +3,7 @@ The "The RSpec Book":http://www.pragprog.com/titles/achbd/the-rspec-book demonst
 h2. Beta 7 / Coming soon ...
 
 * rspec-1.2.7
-* rspec-rails-1.2.7
+* rspec-rails-1.2.7.1
 * cucumber-0.3.11
 * webrat-0.4.4
 
