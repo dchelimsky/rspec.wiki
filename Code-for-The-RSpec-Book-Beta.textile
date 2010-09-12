@@ -1,5 +1,11 @@
 The libs referenced in The "The RSpec Book":http://www.pragprog.com/titles/achbd/the-rspec-book are all in active development with frequent releases. The book demonstrates features that may have changed in newer versions. Here are the lib versions that _should_ work with each beta release:
 
+h2. Beta 15
+
+* rspec-2.0.0.beta.18
+* cucumber-0.8.5
+* webrat-0.7.2.beta.1
+
 h2. Beta 14
 
 For all the chapters that were updated (red headers):
