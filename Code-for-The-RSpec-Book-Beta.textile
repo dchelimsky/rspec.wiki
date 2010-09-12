@@ -1,4 +1,4 @@
-The "The RSpec Book":http://www.pragprog.com/titles/achbd/the-rspec-book demonstrates some features that are in development branches but not yet released. Here are instructions to install all the libs that you need to work through The RSpec Book:
+The libs referenced in The "The RSpec Book":http://www.pragprog.com/titles/achbd/the-rspec-book are all in active development with frequent releases. The book demonstrates features that may have changed in newer versions. Here are the lib versions that _should_ work with each beta release:
 
 h2. Beta 10, 11, 12
 
