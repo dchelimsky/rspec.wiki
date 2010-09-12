@@ -1,4 +1,4 @@
-*SEE [[Rails 2.3]] for information on upgrading to rails-2.3 and rspec-1.2*
+*SEE [[config.gem (for Rails)]] for information on upgrading to rails-2.3 and rspec-1.2*
 
 The "rspec-rails":http://github.com/dchelimsky/rspec-rails repository holds the source for the rspec-rails gem/plugin. Clone this repo if you:
 * want to build the rspec-rails gem from the latest source
