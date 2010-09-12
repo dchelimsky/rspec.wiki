@@ -1,5 +1,14 @@
 The libs referenced in The "The RSpec Book":http://www.pragprog.com/titles/achbd/the-rspec-book are all in active development with frequent releases. The book demonstrates features that may have changed in newer versions. Here are the lib versions that _should_ work with each beta release:
 
+h2. Beta 14
+
+For all the chapters that were updated (red headers):
+
+* rspec-2.0.0.beta.18
+* cucumber-0.8.5
+
+For all the reset (gray headers), same versions as Beta 13.
+
 h2. Beta 13
 
 * rspec-1.3.0
