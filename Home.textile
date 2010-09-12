@@ -6,6 +6,10 @@
 "rspec website":http://rspec.info |
 "rspec at rubyforge":http://rubyforge.org/projects/rspec
 
+The "rspec":http://github.com/dchelimsky/rspec repository holds the source for the rspec gem/plugin. Clone this repo if you:
+* want to build the rspec-rails gem from the latest source
+* want to install it as a rails plugin in combination with the "rspec-rails":http://github.com/dchelimsky/rspec-rails plugin.
+
 h3. Build and install the rspec gem
 
 <code><pre>
@@ -15,5 +19,6 @@ rake gem
 gem install pkg/rspec-X.X.X.gem
 </pre></code>
 
-*NOTE:* see "rspec-rails":http://github.com/dchelimsky/rspec-rails/wikis if you want to use
-rspec with your "Ruby on Rails":http://www.rubyonrails.org app
+h3. Install as a Rails plugin
+
+See "rspec-rails":http://github.com/dchelimsky/rspec-rails
