@@ -6,5 +6,4 @@
 
 <b>rspec</b> | "rspec-dev":http://github.com/dchelimsky/rspec-dev/wikis | "rspec.info":http://rspec.info | "rdoc":http://rspec.rubyforge.org/rspec | "rubyforge":http://rubyforge.org/projects/rspec
 
-
-See [[a-table-of-contents]] for installation and development topics.
+See [[a table of contents]] for installation and development topics.
