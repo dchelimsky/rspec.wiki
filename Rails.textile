@@ -43,6 +43,8 @@ cd ../../
 ruby script/generate rspec
 </pre>
 
-h3. Layout
+h3. File Layout Necessary
 
-You can see a demo rspec layout by running @ruby script/generate rspec_scaffold ModelName@ (creates model, specs)
+You can see a demo rspec layout by running @ruby script/generate rspec_scaffold ModelName@ (creates model, specs).
+
+It's also listed [http://rspec.info/rails/ here].
