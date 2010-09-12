@@ -9,3 +9,5 @@ We're in the process of moving some things around. I'll add more context to this
 "http://github.com/dchelimsky/rspec-tmbundle":http://github.com/dchelimsky/rspec-tmbundle holds the TextMate bundle
 
 "http://github.com/dchelimsky/rspec-dev":http://github.com/dchelimsky/rspec-dev holds the peripherals needed by rspec developers/contributors, and includes the other repos as git-submodules
+
+The full history prior to the breakup is available in each repo.
