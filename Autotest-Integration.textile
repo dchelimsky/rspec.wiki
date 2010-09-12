@@ -49,3 +49,5 @@ In your @~/.autotest@ or @./.autotest@ file, add:
 <pre>
 require 'autotest/growl'
 </pre>
+
+For more details, see "getting-started-with-autotest":http://ph7spot.com/musings/getting-started-with-autotest
