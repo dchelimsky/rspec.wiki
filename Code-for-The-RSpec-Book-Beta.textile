@@ -12,7 +12,7 @@ h2. Beta 10 / 2009-09-22 and Beta 11/2009-10-28
 
 For the Automated Browser chapter, if you've upgraded to Snow Leopard, see "http://agilesoftwaretesting.com/?p=105":http://agilesoftwaretesting.com/?p=105 and make sure you've got the right libsqlite3.dylib installed.
 
-To install the webrat release candidate gems:
+To install the webrat release candidate gem:
 
 <pre>
 [sudo] gem install webrat --prerelease
