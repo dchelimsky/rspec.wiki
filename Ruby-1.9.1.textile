@@ -1,4 +1,4 @@
-rspec and rspec-rails >= 1.1.99.15 works with Ruby 1.9.1
+rspec and rspec-rails >= 1.2.0 works with Ruby 1.9.1
 
 <pre>
     [david: rspec (master)]$ multiruby -S rake spec
