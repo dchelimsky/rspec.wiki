@@ -31,11 +31,11 @@ The <code>spork --bootstrap</code> command adds some instructions and code to <c
 
 Add <code>--drb</code> to <code>spec/spec.opts</code>
 
-5. Fire up spork
+5. Fire up spork in one windows
 
 <pre><code>spork rspec</code></pre>
 
-6. Run your specs
+6. Run your specs in another.
 
 <pre><code>autospec</code></pre>
 
