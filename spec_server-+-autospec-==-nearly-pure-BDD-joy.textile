@@ -27,4 +27,4 @@ A couple of words of caution:
 
 [Note]
 
-Switching the cache_classes to false will break Cucumber (http://rspec.lighthouseapp.com/projects/16211/tickets/165-error-when-not-caching-classes)
+Switching the cache_classes to false will break Cucumber ("http://rspec.lighthouseapp.com/projects/16211/tickets/165-error-when-not-caching-classes":http://rspec.lighthouseapp.com/projects/16211/tickets/165-error-when-not-caching-classes)
