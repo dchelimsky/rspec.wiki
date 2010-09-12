@@ -3,21 +3,18 @@ There is little joy in waiting around for rails to load up every time you want t
 The remedy is a combination of DRb and Autotest, in the form of rspec-rails' spec_server and autospec scripts. Here's how (assumes rspec-rails >= 1.1.99.x and rails >= 2.0.5):
 
 1. In config/environments/test.rb
-<pre>
-config.cache_classes = false
+<pre><code>config.cache_classes = false
 config.action_view.cache_template_loading = false # rails >= 2.3 only
-</pre>
+</code></pre>
 
 2. Add --drb to spec/spec.opts:
-<pre>
---drb
-</pre>
+<pre><code>--drb
+</code></pre>
 
 3. In a shell
-<pre>
-$ rake spec:server:start
+<pre><code>$ rake spec:server:start
 $ script/autospec
-</pre>
+</code></pre>
 
 4. Start writing!
 
@@ -31,11 +28,10 @@ h3. Warnings
 
 Switching the "cache_classes to false will break Cucumber":http://rspec.lighthouseapp.com/projects/16211/tickets/165-error-when-not-caching-classes, so you'll want to have a separate environment for cucumber if you're doing this. Duplicate your environments/test.rb file to cucumber.rb and change cache_classes to true. Then add this environment setting to script/cucumber:
 
-<pre>
-#!/usr/bin/env ruby
+<pre><code>#!/usr/bin/env ruby
 begin
   ENV['RAILS_ENV'] = 'cucumber'
-</pre>
+</code></pre>
 
 h1. Spork - An alternative to spec_sever that works on Rails and all other Ruby projects
 
