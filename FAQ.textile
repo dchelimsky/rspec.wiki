@@ -47,7 +47,7 @@ describe "level 1" do
 end
 </pre>
 
-h3. How to do "dynamically" specs
+h3(#dynamic_specs). How to do "dynamically" specs
 
 It looks something like
 
