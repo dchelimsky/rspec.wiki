@@ -1,4 +1,4 @@
-See "http://zentest.rubyforge.org/ZenTest/Autotest.html":http://zentest.rubyforge.org/ZenTest/Autotest.html first. <b>&lt; Link is broken</b>
+See "http://zentest.rubyforge.org/ZenTest/Autotest.html":http://zentest.rubyforge.org/ZenTest/Autotest.html first.
 
 RSpec wraps the autotest command with "an autospec command":https://rspec.lighthouseapp.com/projects/5645/tickets/394
 
