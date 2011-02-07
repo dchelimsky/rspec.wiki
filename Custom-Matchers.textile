@@ -27,7 +27,7 @@ h3. Writing the matcher
 Here's how to write the matcher for this:
 
 <pre>
-Spec::Matchers.define :be_a_multiple_of do |expected|
+RSpec::Matchers.define :be_a_multiple_of do |expected|
   match do |actual|
     actual % expected == 0
   end
@@ -78,7 +78,7 @@ h3. Custom failure messages
 If you prefer to customize the failure messages, you can do so like this:
 
 <pre>
-Spec::Matchers.define :be_a_multiple_of do |expected|
+RSpec::Matchers.define :be_a_multiple_of do |expected|
   match do |actual|
     actual % expected == 0
   end
@@ -102,7 +102,7 @@ h3. Helper Methods
 Not much to say here: just write them:
 
 <pre>
-Spec::Matchers.define :be_a_multiple_of do |expected|
+RSpec::Matchers.define :be_a_multiple_of do |expected|
   match do |actual|
     do_the_math(actual, expected)
   end
