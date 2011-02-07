@@ -130,6 +130,6 @@ Coming soon ...
 
 h3. Changes since rspec-1.2.0
 
-rspec-1.2.3 deprecates Spec::Matchers.create in favor of Spec::Matchers.define. The deprecated method will be removed from rspec-1.3.
+rspec-1.2.3 deprecates Spec::Matchers.create in favor of Spec::Matchers.define. The deprecated method will be removed from rspec-1.3. rspec-2 deprecates Spec::Matchers.define in favor of RSpec::Matchers.define.
 
 rspec-1.2.3 introduced the diffable() method, so previous versions don't support it.
