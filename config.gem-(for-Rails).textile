@@ -64,7 +64,6 @@ You MUST allow this to update the following generated files:
 
 * lib/tasks/rspec.rake
 * script/spec
-* script/spec_server
 
 You need not allow this to update spec/spec_helper.rb if you have any customizations, but if you do, change the line that reads:
 
