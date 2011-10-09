@@ -3,9 +3,9 @@ RSpec generates the output you see on the command line using _formatters_ that r
 One question that came up recently was how to get rspec to abort on the first failure. A custom formatter is a simple solution for this. We can start with the progress bar formatter and override one method:
 
 <pre>
-require 'spec/runner/formatter/progress_bar_formatter'
+require 'rspec/core/formatters/progress_formatter'
 
-class AbortOnFirstFailureFormatter < Spec::Runner::Formatter::ProgressBarFormatter
+class AbortOnFirstFailureFormatter < RSpec::Core::Formatters::ProgressFormatter
   def example_failed(example, counter, failure)
     super
     @output.puts "Aborting after first failure"
@@ -17,19 +17,19 @@ end
 To use this formatter, you need to require the file it lives in and pass the classname to the format argument on the command line:
 
 <pre>
-spec spec --require spec/support/formatters/abort_on_first_failure_formatter.rb --format AbortOnFirstFailureFormatter
+rspec spec --require spec/support/formatters/abort_on_first_failure_formatter.rb --format AbortOnFirstFailureFormatter
 </pre>
 
 As that is a fair amount to type, you could also set those arguments up in a rake task, like this:
 
 <pre>
 namespace :spec do
-  Spec::Rake::SpecTask.new('abort_early') do |t|
-    t.spec_opts = %w[--require spec/support/formatters/abort_on_first_failure_formatter.rb --format AbortOnFirstFailureFormatter]
+  RSpec::Core::RakeTask.new('abort_early') do |t|
+    t.rspec_opts = %w[--require spec/support/formatters/abort_on_first_failure_formatter.rb --format AbortOnFirstFailureFormatter]
   end
 end
 </pre>
 
 Now just type 'rake spec:abort_early' and you're off and running.
 
-Take a look at the rdoc for Spec::Runner::Formatter::BaseFormatter for more information.
+Take a look at the rdoc for RSpec::Core::Formatters::BaseFormatter for more information.
