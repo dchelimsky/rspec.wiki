@@ -1,4 +1,4 @@
-Writing custom matchers is dead simple now, with the new Matcher DSL released in rspec-1.2.0. We've made a couple of small changes, since it's initial release, so what follows works with rspec-1.2.4 and up. Notes about previous versions below.
+Writing custom matchers is dead simple now, with the new Matcher DSL released in rspec-1.2.0. We've made a couple of small changes, since its initial release, so what follows works with rspec-1.2.4 and up. Notes about previous versions below.
 
 h3. Start with an example you want to refactor
 
