@@ -60,6 +60,12 @@ h3. IMPORTANT: Regenerate the rspec files
 $ script/generate rspec
 </pre>
 
+In Rails >= 3
+
+<pre>
+$ rails g rspec:install
+</pre>
+
 You MUST allow this to update the following generated files:
 
 * lib/tasks/rspec.rake
