@@ -32,4 +32,4 @@ end
 
 Now just type 'rake spec:abort_early' and you're off and running.
 
-Take a look at the rdoc for RSpec::Core::Formatters::BaseFormatter for more information.
+Take a look at the <a href="http://rubydoc.info/gems/rspec-core/2.6.4/RSpec/Core/Formatters/BaseFormatter">rdoc for RSpec::Core::Formatters::BaseFormatter</a> for more information.
