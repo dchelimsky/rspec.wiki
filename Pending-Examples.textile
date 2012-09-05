@@ -5,18 +5,18 @@ ex:
 
 Here's how to write them:
 
-<pre><code>it "should do something" # no block
+<pre><code>it "does something" # no block
 </code></pre>
  or
 
-<pre><code>it "should do something" do
+<pre><code>it "does something" do
   pending "an announcement"
   # any code after the pending statement will not be run
 end
 </code></pre>
 or
 
-<pre><code>it "should do something" do
+<pre><code>it "does something" do
   pending "an announcement" do
     # any code in this block *will* be run
     # - if it fails or raises, it will be reported as pending
