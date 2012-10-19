@@ -9,7 +9,7 @@ A: you can nest @describe@ and @context@, but not @it@, nor any of its' aliases 
 <pre>
 describe "something" do
   context "in some context" do
-    it "behaves one one" do
+    it "behaves one way" do
       ...
     end
   end
