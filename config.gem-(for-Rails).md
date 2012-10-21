@@ -2,18 +2,18 @@ Issues related to configuring rspec gems in rails 2.2 (see "Check the configurat
 
 Here are the steps to upgrade to the 1.2.0 gems on a Mac.
 
-h3. Install the 1.2 gems
+### Install the 1.2 gems
 
 <pre>
 [sudo] gem install rspec
 [sudo] gem install rspec-rails
 </pre>
 
-h3. Remove the old rspec libs from the app
+### Remove the old rspec libs from the app
 
 If you've got rspec, rspec-rails, dchelimsky-rspec, or dchelimsky-rspec-rails installed in vendor/gems or vendor/plugins, get rid of them (or set them aside in case you need to roll back this process).
 
-h3. Remove the old rspec.rake file
+### Remove the old rspec.rake file
 
 <pre>
 rm lib/tasks/rspec.rake
@@ -21,7 +21,7 @@ rm lib/tasks/rspec.rake
 
 The old rspec.rake file is the source of most of the problems that people have experienced with configuring rspec gems in the past. It depended on rspec, so we had a catch 22 that manifested itself in numerous ways. For example, if the project didn't bundle the gems, and you cloned the project to a new environment with no rspec installed, none of the rake tasks would work because rake would load up rspec.rake and errors would follow. That's just one of many. Trust me - get rid of it.
 
-h3. Configure the gems
+### Configure the gems
 
 <pre>
 # in config/environments/test.rb
@@ -32,7 +32,7 @@ config.gem "rspec-rails", :lib => false, :version => ">= 1.2.0"
 NOTES:
 * use :lib => false, as we don't need rails to ever load the libs for you (it's managed by the rake tasks)
 
-h3. Check the configuration
+### Check the configuration
 
 <pre>
 $ rake gems RAILS_ENV=test
@@ -45,7 +45,7 @@ NOTES:
 
 [error_gist]http://gist.github.com/104607
 
-h3. Bundle the gems
+### Bundle the gems
 
 This part is entirely optional. If you want to bundle the gems in the app (in vendor/gems) as well, do this:
 
@@ -54,7 +54,7 @@ $ sudo rake gems:unpack RAILS_ENV=test
 $ sudo rake gems:unpack:dependencies RAILS_ENV=test
 </pre>
 
-h3. IMPORTANT: Regenerate the rspec files
+### IMPORTANT: Regenerate the rspec files
 
 <pre>
 $ script/generate rspec
