@@ -23,7 +23,7 @@ h3. Provide some context
 
 Help us help you by providing the following information:
 
-* What rspec version you're using: <code>spec --version</code>, <code>script/spec --version</code> for rails
+* What rspec version you're using: <code>rspec --version</code>, <code>script/rspec --version</code> for rails
 * What other gems and versions you're using: <code>gem list</code>
 * What command you ran
 * What the output, error message and trace was: <code>--backtrace</code>
