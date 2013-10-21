@@ -1,4 +1,4 @@
-For rspec2, see "https://github.com/rspec/rspec/wiki/autotest":https://github.com/rspec/rspec/wiki/autotest
+For rspec2, see <del>"https://github.com/rspec/rspec/wiki/autotest":https://github.com/rspec/rspec/wiki/autotest</del>
 
 See "http://zentest.rubyforge.org/ZenTest/Autotest.html":http://zentest.rubyforge.org/ZenTest/Autotest.html first.
 
