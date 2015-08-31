@@ -121,7 +121,7 @@ h3. Where to store them
 
 You can store custom matcher definitions anywhere you want, but the convention is to keep them in files spec/support/matchers/ and then require them from spec/spec_helper.rb like this:
 
-<pre>Dir[File.dirname(__FILE__) + "/support/**/*.rb"].each {|f| require f}
+<pre>Dir[File.dirname(__FILE__) + "/support/**/*.rb"].each { |f| require f }
 </pre>
 
 h3. Limitations
