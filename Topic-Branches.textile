@@ -123,7 +123,7 @@ To make use of all this, all you have to do is:
 Given our example commits X, Y and Z you might want clean up the  
 history to make it easier to review (because the easier to review, the  
 more likely it is to be accepted, you'll receive better feedback, and  
-bugs are more likely to be caught). By running <code>git rebase -- interactive</code> you can:
+bugs are more likely to be caught). By running <code>git rebase --interactive</code> you can:
 
 * remove a commit from a series (you realize that commit "Y" doesn't really belong in the series)
 * amend a commit (you realize that the commit message for "X" isn't quite right)
